@@ -48,6 +48,139 @@ We developed and tested Chatterbox on Python 3.11 on Debian 11 OS; the versions 
 
 ## Usage
 
+### CLI usage
+
+This repository includes local helper scripts for generating one WAV file per subtitle segment.
+The default reference voice is `assets/audio/voice-reference.wav`.
+
+### Generate from JSON subtitles
+
+Use `clon-voice.py` when your subtitles are in JSON format:
+
+```shell
+python3 clon-voice.py
+```
+
+Custom paths:
+
+```shell
+python3 clon-voice.py \
+  --subtitles assets/subtitles/subtitles_video.json \
+  --voice assets/audio/voice-reference.wav \
+  --output output
+```
+
+Use a different text field from the JSON, for example English text:
+
+```shell
+python3 clon-voice.py --text-key text_en
+```
+
+### Generate from SRT subtitles
+
+Use `clon-voice-str.py` when your subtitles are in `.srt` format:
+
+```shell
+python3 clon-voice-str.py
+```
+
+By default it reads:
+
+```text
+assets/subtitles/subtitles_video_en.srt
+```
+
+and writes:
+
+```text
+output-srt/
+```
+
+Custom SRT and output folder:
+
+```shell
+python3 clon-voice-str.py \
+  --subtitles assets/subtitles/subtitles_video_es.srt \
+  --voice assets/audio/voice-reference.wav \
+  --output output-srt-es
+```
+
+### Timing controls
+
+The SRT script does not stretch or compress speech, because that changes pitch. Instead it trims edge silence, tries multiple natural generations, and pads with silence if the generated speech is shorter than the subtitle window.
+
+Try more generations per segment when some clips are still too long:
+
+```shell
+python3 clon-voice-str.py --attempts-per-segment 5
+```
+
+Keep the model's original leading/trailing silence:
+
+```shell
+python3 clon-voice-str.py --keep-silence
+```
+
+Adjust silence trimming:
+
+```shell
+python3 clon-voice-str.py \
+  --silence-threshold-ratio 0.03 \
+  --trim-padding 0.03
+```
+
+### Accent controls
+
+`ChatterboxTurboTTS` is English-only and does not expose direct accent controls. For accent/language control, use the multilingual model:
+
+```shell
+python3 clon-voice-str.py \
+  --model multilingual \
+  --language-id en \
+  --accent-strength 0.3
+```
+
+Lower `--accent-strength` follows the selected language tag more. Higher values follow the reference voice/accent more.
+
+Spanish subtitles with Spanish language conditioning:
+
+```shell
+python3 clon-voice-str.py \
+  --model multilingual \
+  --language-id es \
+  --subtitles assets/subtitles/subtitles_video_es.srt \
+  --output output-srt-es
+```
+
+Optional multilingual v3 checkpoint:
+
+```shell
+python3 clon-voice-str.py \
+  --model multilingual \
+  --multilingual-t3-model v3 \
+  --language-id es
+```
+
+### Duration-match variant
+
+Use `clon-voice-4.py` to generate several natural attempts per segment and keep the one closest to each target duration:
+
+```shell
+python3 clon-voice-4.py
+```
+
+More attempts:
+
+```shell
+python3 clon-voice-4.py --attempts-per-segment 5
+```
+
+The output folder is:
+
+```text
+output-option-4/
+```
+
 ##### Chatterbox-Turbo
 
 ```python

@@ -1,0 +1,95 @@
+1
+00:00:00,040 --> 00:00:06,009
+There's a guy who, in 2014, opened a laptop in a cafe in Thailand and built "Nomad List."
+
+2
+00:00:06,280 --> 00:00:08,960
+No team, no investors, no office,
+
+3
+00:00:09,000 --> 00:00:12,150
+and today it brings in almost 3 million dollars a year.
+
+4
+00:00:12,199 --> 00:00:15,720
+Today, on the internet's forgotten greats: Indie Hackers.
+
+5
+00:00:15,759 --> 00:00:22,960
+There is an entire generation of developers who decided they did not need permission to build their business.
+
+6
+00:00:23,000 --> 00:00:26,960
+They do not raise rounds, they do not look for cofounders, they do not make pitch decks.
+
+7
+00:00:27,000 --> 00:00:30,239
+They write code, launch fast, and charge from day one.
+
+8
+00:00:30,280 --> 00:00:33,679
+And if it does not work, they launch another one the following week.
+
+9
+00:00:33,719 --> 00:00:36,399
+It is accelerated product testing.
+
+10
+00:00:36,439 --> 00:00:40,950
+For example, Marc Lou launches a new product every few weeks.
+
+11
+00:00:41,000 --> 00:00:45,289
+Johnny Finn left his corporate job and now lives off his own SaaS products.
+
+12
+00:00:45,399 --> 00:00:50,159
+Shayne Coplan was only 22 years old when he founded "Polymarket."
+
+13
+00:00:50,200 --> 00:00:54,079
+Alone, coding from the bathroom of his apartment in New York.
+
+14
+00:00:54,119 --> 00:00:57,520
+Without a cent, and selling his things to pay the rent.
+
+15
+00:00:57,560 --> 00:00:59,920
+Today, he is the youngest billionaire in the world.
+
+16
+00:00:59,960 --> 00:01:03,600
+With a platform valued at 9 billion dollars.
+
+17
+00:01:03,640 --> 00:01:06,719
+The industry told you that you need a seed round.
+
+18
+00:01:06,760 --> 00:01:12,209
+A team of 20 people and an office downtown to build something real.
+
+19
+00:01:12,280 --> 00:01:16,239
+Today, in an era where AI creates an app for you in seconds.
+
+20
+00:01:16,280 --> 00:01:19,040
+The indie hacking movement has exploded.
+
+21
+00:01:19,079 --> 00:01:24,540
+All you need is a problem, a solution, and the discipline to sit down and build it.
+
+22
+00:01:24,680 --> 00:01:27,760
+The important question is not whether they made it.
+
+23
+00:01:27,799 --> 00:01:31,120
+The question is: why have you still not started?
+
+24
+00:01:31,159 --> 00:01:35,439
+I am David, the narrator of this video, and if you liked this content, share it.

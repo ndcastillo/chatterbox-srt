@@ -1,0 +1,96 @@
+1
+00:00:00,040 --> 00:00:06,009
+Il y a un type qui, en 2014, a ouvert son ordinateur portable dans un café en Thaïlande et a créé « Nomad List ».
+
+2
+00:00:06,280 --> 00:00:08,960
+Sans équipe, sans investisseurs, sans bureau,
+
+3
+00:00:09,000 --> 00:00:12,150
+et aujourd’hui, il génère près de 3 millions de dollars par an.
+
+4
+00:00:12,199 --> 00:00:15,720
+Aujourd’hui, dans les grands mythes d’Internet : les Indie Hackers.
+
+5
+00:00:15,759 --> 00:00:22,960
+Il existe toute une génération de développeurs qui ont décidé qu’ils n’avaient pas besoin de demander la permission pour construire leur entreprise.
+
+6
+00:00:23,000 --> 00:00:26,960
+Ils ne lèvent pas de fonds, ne cherchent pas de cofondateurs, ne préparent pas de pitch decks.
+
+7
+00:00:27,000 --> 00:00:30,239
+Ils écrivent du code, lancent rapidement et encaissent dès le premier jour.
+
+8
+00:00:30,280 --> 00:00:33,679
+Et si ça ne fonctionne pas, ils lancent autre chose la semaine suivante.
+
+9
+00:00:33,719 --> 00:00:36,399
+C’est un test de produit accéléré.
+
+10
+00:00:36,439 --> 00:00:40,950
+Par exemple, Marc Lou lance un nouveau produit toutes les quelques semaines.
+
+11
+00:00:41,000 --> 00:00:45,289
+Johnny FD a quitté son emploi en entreprise et vit désormais de ses propres projets.
+
+12
+00:00:45,399 --> 00:00:50,159
+Shayne Coplan avait à peine 22 ans lorsqu’il a fondé « Polymarket ».
+
+13
+00:00:50,200 --> 00:00:54,079
+Seul, en programmant depuis la salle de bain de son appartement à New York.
+
+14
+00:00:54,119 --> 00:00:57,520
+Sans un sou, et en vendant ses affaires pour payer le loyer.
+
+15
+00:00:57,560 --> 00:00:59,920
+Aujourd’hui, c’est le plus jeune milliardaire du monde.
+
+16
+00:00:59,960 --> 00:01:03,600
+Avec une plateforme valorisée à 9 milliards de dollars.
+
+17
+00:01:03,640 --> 00:01:06,719
+L’industrie t’a fait croire que tu avais besoin d’un tour de financement seed,
+
+18
+00:01:06,760 --> 00:01:12,209
+d’une équipe de 20 personnes et d’un bureau en centre-ville pour construire quelque chose de réel.
+
+19
+00:01:12,280 --> 00:01:16,239
+Aujourd’hui, en pleine époque où l’IA peut te créer une application en quelques secondes,
+
+20
+00:01:16,280 --> 00:01:19,040
+le mouvement Indie Hacking a explosé.
+
+21
+00:01:19,079 --> 00:01:24,540
+Tout ce dont tu as besoin, c’est d’un problème, d’une solution et de la discipline de t’asseoir pour la construire.
+
+22
+00:01:24,680 --> 00:01:27,760
+La vraie question n’est pas de savoir s’ils y sont arrivés.
+
+23
+00:01:27,799 --> 00:01:31,120
+La question, c’est : pourquoi toi, tu n’as toujours pas commencé ?
+
+24
+00:01:31,159 --> 00:01:35,439
+Je suis David, le narrateur de cette vidéo, et si ce contenu t’a plu, partage-le.
+

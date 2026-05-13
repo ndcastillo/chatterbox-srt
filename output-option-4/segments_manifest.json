@@ -1,0 +1,388 @@
+{
+  "segments": [
+    {
+      "id": "0",
+      "start": 0.04,
+      "end": 6.01,
+      "duration": 5.97,
+      "generated_duration": 5.64,
+      "duration_delta": -0.33000000000000007,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "There a guy who in 2014 opened a laptop in a cafe from Thailand and built \"Nomad Liz\".",
+      "audio": "output-option-4/segment_000_000.04-006.01.wav"
+    },
+    {
+      "id": "1",
+      "start": 6.28,
+      "end": 8.96,
+      "duration": 2.6800000000000006,
+      "generated_duration": 3.2,
+      "duration_delta": 0.5199999999999996,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Without team, without investors, without office,",
+      "audio": "output-option-4/segment_001_006.28-008.96.wav"
+    },
+    {
+      "id": "2",
+      "start": 9.0,
+      "end": 12.15,
+      "duration": 3.1500000000000004,
+      "generated_duration": 3.08,
+      "duration_delta": -0.07000000000000028,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "and today bills almost 3 million dollars a year.",
+      "audio": "output-option-4/segment_002_009.00-012.15.wav"
+    },
+    {
+      "id": "3",
+      "start": 12.2,
+      "end": 15.72,
+      "duration": 3.5200000000000014,
+      "generated_duration": 3.44,
+      "duration_delta": -0.0800000000000014,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Today, in big geeks of the internet, Indie Hackers.",
+      "audio": "output-option-4/segment_003_012.20-015.72.wav"
+    },
+    {
+      "id": "4",
+      "start": 15.76,
+      "end": 22.96,
+      "duration": 7.200000000000001,
+      "generated_duration": 5.36,
+      "duration_delta": -1.8400000000000007,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Today, in big geeks of the internet, the founder of Nomad Liz is featured.",
+      "audio": "output-option-4/segment_004_015.76-022.96.wav"
+    },
+    {
+      "id": "5",
+      "start": 23.0,
+      "end": 26.96,
+      "duration": 3.960000000000001,
+      "generated_duration": 2.68,
+      "duration_delta": -1.2800000000000007,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "A successful case of an indie hacker.",
+      "audio": "output-option-4/segment_005_023.00-026.96.wav"
+    },
+    {
+      "id": "6",
+      "start": 27.0,
+      "end": 30.24,
+      "duration": 3.2399999999999984,
+      "generated_duration": 4.48,
+      "duration_delta": 1.240000000000002,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "These are the ones who build their products alone, with little or no budget.",
+      "audio": "output-option-4/segment_006_027.00-030.24.wav"
+    },
+    {
+      "id": "7",
+      "start": 30.28,
+      "end": 33.68,
+      "duration": 3.3999999999999986,
+      "generated_duration": 2.36,
+      "duration_delta": -1.0399999999999987,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "The famous building in public.",
+      "audio": "output-option-4/segment_007_030.28-033.68.wav"
+    },
+    {
+      "id": "8",
+      "start": 33.72,
+      "end": 36.4,
+      "duration": 2.6799999999999997,
+      "generated_duration": 4.4,
+      "duration_delta": 1.7200000000000006,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Sharing code, sharing ideas, sharing the entire journey of your product.",
+      "audio": "output-option-4/segment_008_033.72-036.40.wav"
+    },
+    {
+      "id": "9",
+      "start": 36.44,
+      "end": 40.95,
+      "duration": 4.510000000000005,
+      "generated_duration": 2.92,
+      "duration_delta": -1.5900000000000052,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "And the crazy thing is that they succeed.",
+      "audio": "output-option-4/segment_009_036.44-040.95.wav"
+    },
+    {
+      "id": "10",
+      "start": 41.0,
+      "end": 45.29,
+      "duration": 4.289999999999999,
+      "generated_duration": 2.52,
+      "duration_delta": -1.7699999999999991,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Without a marketing department.",
+      "audio": "output-option-4/segment_010_041.00-045.29.wav"
+    },
+    {
+      "id": "11",
+      "start": 45.4,
+      "end": 50.16,
+      "duration": 4.759999999999998,
+      "generated_duration": 2.0,
+      "duration_delta": -2.759999999999998,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Without a sales team.",
+      "audio": "output-option-4/segment_011_045.40-050.16.wav"
+    },
+    {
+      "id": "12",
+      "start": 50.2,
+      "end": 54.08,
+      "duration": 3.8799999999999955,
+      "generated_duration": 3.84,
+      "duration_delta": -0.039999999999995595,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Simply, with discipline and a problem well identified.",
+      "audio": "output-option-4/segment_012_050.20-054.08.wav"
+    },
+    {
+      "id": "13",
+      "start": 54.12,
+      "end": 57.52,
+      "duration": 3.4000000000000057,
+      "generated_duration": 2.44,
+      "duration_delta": -0.9600000000000057,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "A problem that they themselves had.",
+      "audio": "output-option-4/segment_013_054.12-057.52.wav"
+    },
+    {
+      "id": "14",
+      "start": 57.56,
+      "end": 59.92,
+      "duration": 2.3599999999999994,
+      "generated_duration": 2.32,
+      "duration_delta": -0.03999999999999959,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "And they just decided to solve it.",
+      "audio": "output-option-4/segment_014_057.56-059.92.wav"
+    },
+    {
+      "id": "15",
+      "start": 59.96,
+      "end": 63.6,
+      "duration": 3.6400000000000006,
+      "generated_duration": 2.8,
+      "duration_delta": -0.8400000000000007,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Building something that others also needed.",
+      "audio": "output-option-4/segment_015_059.96-063.60.wav"
+    },
+    {
+      "id": "16",
+      "start": 63.64,
+      "end": 66.72,
+      "duration": 3.0799999999999983,
+      "generated_duration": 2.72,
+      "duration_delta": -0.3599999999999981,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "And that's the magic of indie hackers.",
+      "audio": "output-option-4/segment_016_063.64-066.72.wav"
+    },
+    {
+      "id": "17",
+      "start": 66.76,
+      "end": 72.21,
+      "duration": 5.449999999999989,
+      "generated_duration": 2.24,
+      "duration_delta": -3.2099999999999884,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "They don't start with an idea.",
+      "audio": "output-option-4/segment_017_066.76-072.21.wav"
+    },
+    {
+      "id": "18",
+      "start": 72.28,
+      "end": 76.24,
+      "duration": 3.9599999999999937,
+      "generated_duration": 1.96,
+      "duration_delta": -1.9999999999999938,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "They start with a problem.",
+      "audio": "output-option-4/segment_018_072.28-076.24.wav"
+    },
+    {
+      "id": "19",
+      "start": 76.28,
+      "end": 79.04,
+      "duration": 2.760000000000005,
+      "generated_duration": 2.6,
+      "duration_delta": -0.16000000000000503,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "A problem that needs a solution.",
+      "audio": "output-option-4/segment_019_076.28-079.04.wav"
+    },
+    {
+      "id": "20",
+      "start": 79.08,
+      "end": 84.54,
+      "duration": 5.460000000000008,
+      "generated_duration": 5.16,
+      "duration_delta": -0.3000000000000078,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "All you need is a problem, a solution and the discipline to sit down and build it.",
+      "audio": "output-option-4/segment_020_079.08-084.54.wav"
+    },
+    {
+      "id": "21",
+      "start": 84.68,
+      "end": 87.76,
+      "duration": 3.0799999999999983,
+      "generated_duration": 2.96,
+      "duration_delta": -0.11999999999999833,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "The important question is not if they succeeded.",
+      "audio": "output-option-4/segment_021_084.68-087.76.wav"
+    },
+    {
+      "id": "22",
+      "start": 87.8,
+      "end": 91.12,
+      "duration": 3.3200000000000074,
+      "generated_duration": 3.28,
+      "duration_delta": -0.040000000000007585,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "The question is, why haven't you started yet?",
+      "audio": "output-option-4/segment_022_087.80-091.12.wav"
+    },
+    {
+      "id": "23",
+      "start": 91.16,
+      "end": 95.44,
+      "duration": 4.280000000000001,
+      "generated_duration": 4.2,
+      "duration_delta": -0.08000000000000096,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "I'm David, narrator of this video and if you liked this content share it.",
+      "audio": "output-option-4/segment_023_091.16-095.44.wav"
+    }
+  ]
+}
