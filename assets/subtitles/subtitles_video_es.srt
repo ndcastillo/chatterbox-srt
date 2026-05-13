@@ -1,0 +1,95 @@
+1
+00:00:00,040 --> 00:00:06,009
+Hay un tipo que en 2014 se abrió una laptop en un café de taillandia y construyó "Nomad Liz".
+
+2
+00:00:06,280 --> 00:00:08,960
+Sin equipos, sin inversores, sin oficina,
+
+3
+00:00:09,000 --> 00:00:12,150
+y hoy factura casi 3 millones de dólares al año.
+
+4
+00:00:12,199 --> 00:00:15,720
+Hoy, en grandes de mi urdos del internet, Indie Hackers.
+
+5
+00:00:15,759 --> 00:00:22,960
+Existe una generación entera de desarrolladores que decidieron que no necesitaban pedir permiso para construir su negocio.
+
+6
+00:00:23,000 --> 00:00:26,960
+No levantan rondas, no buscan confundadores, no arman pitch decks.
+
+7
+00:00:27,000 --> 00:00:30,239
+Escriven código, lanzad rápido y cobran desde el día 1.
+
+8
+00:00:30,280 --> 00:00:33,679
+Y si no funciona, lanzan otro a la siguiente semana.
+
+9
+00:00:33,719 --> 00:00:36,399
+Es una prueba de producto aselerada.
+
+10
+00:00:36,439 --> 00:00:40,950
+Por ejemplo, Mark Loo, lanzad un producto nuevo cada pocas semanas.
+
+11
+00:00:41,000 --> 00:00:45,289
+Johnny Fin dejo su trabajo corporativo y ahora vive de sus propiosas.
+
+12
+00:00:45,399 --> 00:00:50,159
+Shane Complante ni apenas 22 años cuando fundó "Poly Market".
+
+13
+00:00:50,200 --> 00:00:54,079
+Solo, programando desde el baño de su apartamento en Nueva York.
+
+14
+00:00:54,119 --> 00:00:57,520
+Sin un sentido y vendiendo sus cosas para pagar el alquiler.
+
+15
+00:00:57,560 --> 00:00:59,920
+Hoy, es el multimillonario más joven del mundo.
+
+16
+00:00:59,960 --> 00:01:03,600
+Teniendo una plataforma evaluada en 9.000 millones de dólares.
+
+17
+00:01:03,640 --> 00:01:06,719
+La industria te dedió que necesitas una ronda set.
+
+18
+00:01:06,760 --> 00:01:12,209
+Un equipo de 20 personas y una fiscina en el centro de la ciudad para construir algo real.
+
+19
+00:01:12,280 --> 00:01:16,239
+Hoy, en plena era donde la idea te crea una aplicación en segundos.
+
+20
+00:01:16,280 --> 00:01:19,040
+El movimiento Indie Hacking ha explotado.
+
+21
+00:01:19,079 --> 00:01:24,540
+Lo único que necesitas es un problema, una solución y la disciplina de sentarte a construirla.
+
+22
+00:01:24,680 --> 00:01:27,760
+La pregunta importante no es si ellos lo lograron.
+
+23
+00:01:27,799 --> 00:01:31,120
+La pregunta es ¿Por qué tú todavía no has empezado?
+
+24
+00:01:31,159 --> 00:01:35,439
+Soy David, narrador de este video y se te gustó este contenido compártelo.

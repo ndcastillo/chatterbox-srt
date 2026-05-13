@@ -1,0 +1,2045 @@
+{
+  "createdAt": "2026-05-03T16:55:52.540Z",
+  "segments": [
+    {
+      "id": "0",
+      "start": 0.04,
+      "end": 6.01,
+      "text": "There a guy who in 2014 opened a laptop in a cafe from Thailand and built \"Nomad Liz\".",
+      "words": [
+        {
+          "word": "There",
+          "start": 0.04,
+          "end": 0.2,
+          "probability": 0.8284269,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 0.2,
+          "end": 0.28,
+          "probability": 0.99467367,
+          "line_number": 0
+        },
+        {
+          "word": "guy",
+          "start": 0.37,
+          "end": 0.6,
+          "probability": 0.97033936,
+          "line_number": 0
+        },
+        {
+          "word": "who",
+          "start": 0.6,
+          "end": 0.74,
+          "probability": 0.8174662,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 0.87,
+          "end": 0.93,
+          "probability": 0.93116605,
+          "line_number": 0
+        },
+        {
+          "word": "2014",
+          "start": 0.93,
+          "end": 1.75,
+          "probability": 0.9713745,
+          "line_number": 0
+        },
+        {
+          "word": "opened",
+          "start": 1.75,
+          "end": 1.88,
+          "probability": 0.104966484,
+          "line_number": 0
+        },
+        {
+          "word": "opened",
+          "start": 1.88,
+          "end": 2.28,
+          "probability": 0.6387944,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 2.28,
+          "end": 2.48,
+          "probability": 0.70944166,
+          "line_number": 0
+        },
+        {
+          "word": "laptop",
+          "start": 2.48,
+          "end": 2.89,
+          "probability": 0.95496774,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 2.98,
+          "end": 3.08,
+          "probability": 0.8336481,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 3.08,
+          "end": 3.19,
+          "probability": 0.85438985,
+          "line_number": 0
+        },
+        {
+          "word": "cafe",
+          "start": 3.26,
+          "end": 3.5,
+          "probability": 0.8969843,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 3.5,
+          "end": 3.56,
+          "probability": 0.9454023,
+          "line_number": 0
+        },
+        {
+          "word": "Thailand",
+          "start": 3.65,
+          "end": 4.19,
+          "probability": 0.3232104,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 4.28,
+          "end": 4.3,
+          "probability": 0.5265621,
+          "line_number": 0
+        },
+        {
+          "word": "built",
+          "start": 4.3,
+          "end": 4.97,
+          "probability": 0.77008075,
+          "line_number": 0
+        },
+        {
+          "word": "\"Nomad",
+          "start": 5.07,
+          "end": 5.49,
+          "probability": 0.3853413,
+          "line_number": 0
+        },
+        {
+          "word": "Liz\".",
+          "start": 5.64,
+          "end": 6.01,
+          "probability": 0.42467505,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "start": 6.28,
+      "end": 8.96,
+      "text": "Without team, without investors, without office,",
+      "words": [
+        {
+          "word": "Without",
+          "start": 6.28,
+          "end": 6.46,
+          "probability": 0.6490938,
+          "line_number": 0
+        },
+        {
+          "word": "team,",
+          "start": 6.46,
+          "end": 6.98,
+          "probability": 0.8070585,
+          "line_number": 0
+        },
+        {
+          "word": "without",
+          "start": 7.11,
+          "end": 7.32,
+          "probability": 0.7435729,
+          "line_number": 0
+        },
+        {
+          "word": "investors,",
+          "start": 7.32,
+          "end": 8.189,
+          "probability": 0.9358272,
+          "line_number": 0
+        },
+        {
+          "word": "without",
+          "start": 8.189,
+          "end": 8.41,
+          "probability": 0.64551926,
+          "line_number": 0
+        },
+        {
+          "word": "office,",
+          "start": 8.41,
+          "end": 8.96,
+          "probability": 0.69303787,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "start": 9,
+      "end": 12.15,
+      "text": "and today bills almost 3 million dollars a year.",
+      "words": [
+        {
+          "word": "and",
+          "start": 9,
+          "end": 9.03,
+          "probability": 0.28238484,
+          "line_number": 0
+        },
+        {
+          "word": "today",
+          "start": 9.03,
+          "end": 9.24,
+          "probability": 0.91862524,
+          "line_number": 0
+        },
+        {
+          "word": "bills",
+          "start": 9.24,
+          "end": 9.7,
+          "probability": 0.7773266,
+          "line_number": 0
+        },
+        {
+          "word": "almost",
+          "start": 9.83,
+          "end": 10.01,
+          "probability": 0.96333003,
+          "line_number": 0
+        },
+        {
+          "word": "3",
+          "start": 10.01,
+          "end": 10.22,
+          "probability": 0.7413771,
+          "line_number": 0
+        },
+        {
+          "word": "million",
+          "start": 10.22,
+          "end": 10.78,
+          "probability": 0.9426348,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 10.78,
+          "end": 10.92,
+          "probability": 0.99775565,
+          "line_number": 0
+        },
+        {
+          "word": "dollars",
+          "start": 10.92,
+          "end": 11.48,
+          "probability": 0.97126335,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 11.48,
+          "end": 11.49,
+          "probability": 0.9159606,
+          "line_number": 0
+        },
+        {
+          "word": "year.",
+          "start": 11.65,
+          "end": 12.15,
+          "probability": 0.93324685,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "start": 12.2,
+      "end": 15.72,
+      "text": "Today, in big geeks of the internet, Indie Hackers.",
+      "words": [
+        {
+          "word": "Today,",
+          "start": 12.2,
+          "end": 12.44,
+          "probability": 0.73357785,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 12.53,
+          "end": 12.63,
+          "probability": 0.982851,
+          "line_number": 0
+        },
+        {
+          "word": "big",
+          "start": 12.75,
+          "end": 13.16,
+          "probability": 0.95989287,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 13.17,
+          "end": 13.28,
+          "probability": 0.9386581,
+          "line_number": 0
+        },
+        {
+          "word": "my",
+          "start": 13.31,
+          "end": 13.45,
+          "probability": 0.3407001,
+          "line_number": 0
+        },
+        {
+          "word": "geeks",
+          "start": 13.45,
+          "end": 13.8,
+          "probability": 0.7328749,
+          "line_number": 0
+        },
+        {
+          "word": "of",
+          "start": 13.8,
+          "end": 14.02,
+          "probability": 0.7255553,
+          "line_number": 0
+        },
+        {
+          "word": "internet,",
+          "start": 14.02,
+          "end": 14.69,
+          "probability": 0.4579234,
+          "line_number": 0
+        },
+        {
+          "word": "Indie",
+          "start": 14.86,
+          "end": 15.05,
+          "probability": 0.7121831,
+          "line_number": 0
+        },
+        {
+          "word": "Hackers.",
+          "start": 15.14,
+          "end": 15.72,
+          "probability": 0.7503779,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "start": 15.76,
+      "end": 22.96,
+      "text": "Today, in big geeks of the internet, the founder of Nomad Liz is featured.",
+      "words": [
+        {
+          "word": "Existe",
+          "start": 15.76,
+          "end": 16.14,
+          "probability": 0.9256175,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 16.14,
+          "end": 16.35,
+          "probability": 0.90866095,
+          "line_number": 0
+        },
+        {
+          "word": "generación",
+          "start": 16.35,
+          "end": 17.12,
+          "probability": 0.98572004,
+          "line_number": 0
+        },
+        {
+          "word": "entera",
+          "start": 17.12,
+          "end": 17.54,
+          "probability": 0.65525734,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 17.54,
+          "end": 17.68,
+          "probability": 0.973346,
+          "line_number": 0
+        },
+        {
+          "word": "desarrolladores",
+          "start": 17.68,
+          "end": 18.76,
+          "probability": 0.9920372,
+          "line_number": 0
+        },
+        {
+          "word": "who",
+          "start": 18.76,
+          "end": 18.91,
+          "probability": 0.71787417,
+          "line_number": 0
+        },
+        {
+          "word": "decidieron",
+          "start": 18.98,
+          "end": 19.56,
+          "probability": 0.7778655,
+          "line_number": 0
+        },
+        {
+          "word": "who",
+          "start": 19.56,
+          "end": 19.64,
+          "probability": 0.8289627,
+          "line_number": 0
+        },
+        {
+          "word": "not",
+          "start": 19.64,
+          "end": 19.76,
+          "probability": 0.93807554,
+          "line_number": 0
+        },
+        {
+          "word": "necesitaban",
+          "start": 19.76,
+          "end": 20.48,
+          "probability": 0.92432594,
+          "line_number": 0
+        },
+        {
+          "word": "pedir",
+          "start": 20.48,
+          "end": 20.88,
+          "probability": 0.8695379,
+          "line_number": 0
+        },
+        {
+          "word": "permiso",
+          "start": 20.88,
+          "end": 21.48,
+          "probability": 0.8451029,
+          "line_number": 0
+        },
+        {
+          "word": "para",
+          "start": 21.48,
+          "end": 21.7,
+          "probability": 0.72075945,
+          "line_number": 0
+        },
+        {
+          "word": "construir",
+          "start": 22.07,
+          "end": 22.3,
+          "probability": 0.9752526,
+          "line_number": 0
+        },
+        {
+          "word": "su",
+          "start": 22.3,
+          "end": 22.42,
+          "probability": 0.8437138,
+          "line_number": 0
+        },
+        {
+          "word": "negocio.",
+          "start": 22.42,
+          "end": 22.96,
+          "probability": 0.96717834,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "start": 23,
+      "end": 26.96,
+      "text": "A successful case of an indie hacker.",
+      "words": [
+        {
+          "word": "No",
+          "start": 23,
+          "end": 23.09,
+          "probability": 0.9227142,
+          "line_number": 0
+        },
+        {
+          "word": "levantan",
+          "start": 23.09,
+          "end": 23.61,
+          "probability": 0.86707926,
+          "line_number": 0
+        },
+        {
+          "word": "rondas,",
+          "start": 23.61,
+          "end": 24.09,
+          "probability": 0.8473461,
+          "line_number": 0
+        },
+        {
+          "word": "not",
+          "start": 24.15,
+          "end": 24.26,
+          "probability": 0.9274332,
+          "line_number": 0
+        },
+        {
+          "word": "buscan",
+          "start": 24.26,
+          "end": 24.63,
+          "probability": 0.7952273,
+          "line_number": 0
+        },
+        {
+          "word": "confundadores,",
+          "start": 24.65,
+          "end": 25.49,
+          "probability": 0.73872054,
+          "line_number": 0
+        },
+        {
+          "word": "not",
+          "start": 25.65,
+          "end": 25.74,
+          "probability": 0.95330435,
+          "line_number": 0
+        },
+        {
+          "word": "arman",
+          "start": 25.74,
+          "end": 26.06,
+          "probability": 0.48384997,
+          "line_number": 0
+        },
+        {
+          "word": "pitch",
+          "start": 26.06,
+          "end": 26.38,
+          "probability": 0.57301587,
+          "line_number": 0
+        },
+        {
+          "word": "decks.",
+          "start": 26.38,
+          "end": 26.96,
+          "probability": 0.5990306,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "start": 27,
+      "end": 30.24,
+      "text": "These are the ones who build their products alone, with little or no budget.",
+      "words": [
+        {
+          "word": "Escriven",
+          "start": 27,
+          "end": 27.43,
+          "probability": 0.5839804,
+          "line_number": 0
+        },
+        {
+          "word": "código,",
+          "start": 27.55,
+          "end": 27.98,
+          "probability": 0.75722086,
+          "line_number": 0
+        },
+        {
+          "word": "lanzad",
+          "start": 27.98,
+          "end": 28.27,
+          "probability": 0.60807395,
+          "line_number": 0
+        },
+        {
+          "word": "rápido",
+          "start": 28.35,
+          "end": 28.76,
+          "probability": 0.73201066,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 28.76,
+          "end": 28.82,
+          "probability": 0.91955084,
+          "line_number": 0
+        },
+        {
+          "word": "cobran",
+          "start": 28.82,
+          "end": 29.18,
+          "probability": 0.65981543,
+          "line_number": 0
+        },
+        {
+          "word": "desde",
+          "start": 29.18,
+          "end": 29.48,
+          "probability": 0.99441755,
+          "line_number": 0
+        },
+        {
+          "word": "el",
+          "start": 29.48,
+          "end": 29.49,
+          "probability": 0.96246684,
+          "line_number": 0
+        },
+        {
+          "word": "día",
+          "start": 29.65,
+          "end": 29.84,
+          "probability": 0.8826821,
+          "line_number": 0
+        },
+        {
+          "word": "1.",
+          "start": 29.84,
+          "end": 30.24,
+          "probability": 0.5394671,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "start": 30.28,
+      "end": 33.68,
+      "text": "The famous building in public.",
+      "words": [
+        {
+          "word": "Y",
+          "start": 30.28,
+          "end": 30.31,
+          "probability": 0.85741323,
+          "line_number": 0
+        },
+        {
+          "word": "if",
+          "start": 30.31,
+          "end": 30.45,
+          "probability": 0.4741005,
+          "line_number": 0
+        },
+        {
+          "word": "not",
+          "start": 30.45,
+          "end": 30.52,
+          "probability": 0.9880104,
+          "line_number": 0
+        },
+        {
+          "word": "funciona,",
+          "start": 30.61,
+          "end": 31.32,
+          "probability": 0.8959106,
+          "line_number": 0
+        },
+        {
+          "word": "lanzan",
+          "start": 31.32,
+          "end": 31.7,
+          "probability": 0.80838853,
+          "line_number": 0
+        },
+        {
+          "word": "otro",
+          "start": 31.8,
+          "end": 32.04,
+          "probability": 0.94554836,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 32.04,
+          "end": 32.11,
+          "probability": 0.4935849,
+          "line_number": 0
+        },
+        {
+          "word": "la",
+          "start": 32.11,
+          "end": 32.25,
+          "probability": 0.81676173,
+          "line_number": 0
+        },
+        {
+          "word": "siguiente",
+          "start": 32.25,
+          "end": 32.77,
+          "probability": 0.990913,
+          "line_number": 0
+        },
+        {
+          "word": "semana.",
+          "start": 32.94,
+          "end": 33.68,
+          "probability": 0.7904645,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "start": 33.72,
+      "end": 36.4,
+      "text": "Sharing code, sharing ideas, sharing the entire journey of your product.",
+      "words": [
+        {
+          "word": "Es",
+          "start": 33.72,
+          "end": 33.84,
+          "probability": 0.8637162,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 33.84,
+          "end": 34.08,
+          "probability": 0.9305428,
+          "line_number": 0
+        },
+        {
+          "word": "prueba",
+          "start": 34.08,
+          "end": 34.57,
+          "probability": 0.9932783,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 34.57,
+          "end": 34.73,
+          "probability": 0.9884703,
+          "line_number": 0
+        },
+        {
+          "word": "producto",
+          "start": 34.73,
+          "end": 35.38,
+          "probability": 0.9322732,
+          "line_number": 0
+        },
+        {
+          "word": "aselerada.",
+          "start": 35.38,
+          "end": 36.4,
+          "probability": 0.7464423,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "start": 36.44,
+      "end": 40.95,
+      "text": "And the crazy thing is that they succeed.",
+      "words": [
+        {
+          "word": "Por",
+          "start": 36.44,
+          "end": 36.6,
+          "probability": 0.9623824,
+          "line_number": 0
+        },
+        {
+          "word": "ejemplo,",
+          "start": 36.6,
+          "end": 37.14,
+          "probability": 0.9460866,
+          "line_number": 0
+        },
+        {
+          "word": "Mark",
+          "start": 37.27,
+          "end": 37.56,
+          "probability": 0.3472343,
+          "line_number": 0
+        },
+        {
+          "word": "Loo,",
+          "start": 37.59,
+          "end": 38.07,
+          "probability": 0.37470278,
+          "line_number": 0
+        },
+        {
+          "word": "lanzad",
+          "start": 38.09,
+          "end": 38.5,
+          "probability": 0.66250074,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 38.5,
+          "end": 38.64,
+          "probability": 0.98734915,
+          "line_number": 0
+        },
+        {
+          "word": "producto",
+          "start": 38.64,
+          "end": 39.2,
+          "probability": 0.96123946,
+          "line_number": 0
+        },
+        {
+          "word": "nuevo",
+          "start": 39.21,
+          "end": 39.57,
+          "probability": 0.9804263,
+          "line_number": 0
+        },
+        {
+          "word": "cada",
+          "start": 39.57,
+          "end": 39.85,
+          "probability": 0.90400386,
+          "line_number": 0
+        },
+        {
+          "word": "pocas",
+          "start": 39.85,
+          "end": 40.2,
+          "probability": 0.5561888,
+          "line_number": 0
+        },
+        {
+          "word": "semanas.",
+          "start": 40.2,
+          "end": 40.95,
+          "probability": 0.924613,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "start": 41,
+      "end": 45.29,
+      "text": "Without a marketing department.",
+      "words": [
+        {
+          "word": "Johnny",
+          "start": 41,
+          "end": 41.39,
+          "probability": 0.53702444,
+          "line_number": 0
+        },
+        {
+          "word": "Fin",
+          "start": 41.39,
+          "end": 41.6,
+          "probability": 0.20383391,
+          "line_number": 0
+        },
+        {
+          "word": "dejo",
+          "start": 41.6,
+          "end": 41.88,
+          "probability": 0.49662328,
+          "line_number": 0
+        },
+        {
+          "word": "su",
+          "start": 41.88,
+          "end": 42.02,
+          "probability": 0.95968235,
+          "line_number": 0
+        },
+        {
+          "word": "trabajo",
+          "start": 42.02,
+          "end": 42.42,
+          "probability": 0.9953132,
+          "line_number": 0
+        },
+        {
+          "word": "corporativo",
+          "start": 42.52,
+          "end": 43.36,
+          "probability": 0.8963512,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 43.36,
+          "end": 43.43,
+          "probability": 0.7048397,
+          "line_number": 0
+        },
+        {
+          "word": "ahora",
+          "start": 43.43,
+          "end": 43.78,
+          "probability": 0.9908449,
+          "line_number": 0
+        },
+        {
+          "word": "vive",
+          "start": 43.8,
+          "end": 44.09,
+          "probability": 0.9098342,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 44.09,
+          "end": 44.23,
+          "probability": 0.9467864,
+          "line_number": 0
+        },
+        {
+          "word": "sus",
+          "start": 44.23,
+          "end": 44.45,
+          "probability": 0.9824499,
+          "line_number": 0
+        },
+        {
+          "word": "propiosas.",
+          "start": 44.45,
+          "end": 45.29,
+          "probability": 0.93591547,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "start": 45.4,
+      "end": 50.16,
+      "text": "Without a sales team.",
+      "words": [
+        {
+          "word": "Shane",
+          "start": 45.4,
+          "end": 45.76,
+          "probability": 0.35163411,
+          "line_number": 0
+        },
+        {
+          "word": "Complante",
+          "start": 45.76,
+          "end": 46.47,
+          "probability": 0.33532575,
+          "line_number": 0
+        },
+        {
+          "word": "ni",
+          "start": 46.47,
+          "end": 46.63,
+          "probability": 0.5828333,
+          "line_number": 0
+        },
+        {
+          "word": "apenas",
+          "start": 46.63,
+          "end": 47.11,
+          "probability": 0.9005791,
+          "line_number": 0
+        },
+        {
+          "word": "22",
+          "start": 47.11,
+          "end": 47.59,
+          "probability": 0.9527845,
+          "line_number": 0
+        },
+        {
+          "word": "años",
+          "start": 47.59,
+          "end": 47.89,
+          "probability": 0.99738276,
+          "line_number": 0
+        },
+        {
+          "word": "cuando",
+          "start": 48.06,
+          "end": 48.47,
+          "probability": 0.86805147,
+          "line_number": 0
+        },
+        {
+          "word": "fundó",
+          "start": 48.47,
+          "end": 48.92,
+          "probability": 0.9091168,
+          "line_number": 0
+        },
+        {
+          "word": "\"Poly",
+          "start": 49.01,
+          "end": 49.32,
+          "probability": 0.5340404,
+          "line_number": 0
+        },
+        {
+          "word": "Market\".",
+          "start": 49.32,
+          "end": 50.16,
+          "probability": 0.74847186,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "start": 50.2,
+      "end": 54.08,
+      "text": "Simply, with discipline and a problem well identified.",
+      "words": [
+        {
+          "word": "Solo,",
+          "start": 50.2,
+          "end": 50.56,
+          "probability": 0.71447706,
+          "line_number": 0
+        },
+        {
+          "word": "programando",
+          "start": 50.56,
+          "end": 51.29,
+          "probability": 0.8781015,
+          "line_number": 0
+        },
+        {
+          "word": "desde",
+          "start": 51.29,
+          "end": 51.62,
+          "probability": 0.95343167,
+          "line_number": 0
+        },
+        {
+          "word": "el",
+          "start": 51.62,
+          "end": 51.75,
+          "probability": 0.9942943,
+          "line_number": 0
+        },
+        {
+          "word": "baño",
+          "start": 51.75,
+          "end": 52.08,
+          "probability": 0.94203055,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 52.08,
+          "end": 52.21,
+          "probability": 0.9778976,
+          "line_number": 0
+        },
+        {
+          "word": "su",
+          "start": 52.21,
+          "end": 52.34,
+          "probability": 0.98488706,
+          "line_number": 0
+        },
+        {
+          "word": "apartamento",
+          "start": 52.34,
+          "end": 53.05,
+          "probability": 0.82111883,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 53.14,
+          "end": 53.2,
+          "probability": 0.5380025,
+          "line_number": 0
+        },
+        {
+          "word": "Nueva",
+          "start": 53.2,
+          "end": 53.52,
+          "probability": 0.94253325,
+          "line_number": 0
+        },
+        {
+          "word": "York.",
+          "start": 53.52,
+          "end": 54.08,
+          "probability": 0.89115137,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "start": 54.12,
+      "end": 57.52,
+      "text": "A problem that they themselves had.",
+      "words": [
+        {
+          "word": "Without",
+          "start": 54.12,
+          "end": 54.29,
+          "probability": 0.92193663,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 54.29,
+          "end": 54.36,
+          "probability": 0.86373097,
+          "line_number": 0
+        },
+        {
+          "word": "sentido",
+          "start": 54.45,
+          "end": 54.82,
+          "probability": 0.59529525,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 54.95,
+          "end": 54.99,
+          "probability": 0.7708882,
+          "line_number": 0
+        },
+        {
+          "word": "vendiendo",
+          "start": 54.99,
+          "end": 55.54,
+          "probability": 0.9501179,
+          "line_number": 0
+        },
+        {
+          "word": "sus",
+          "start": 55.64,
+          "end": 55.83,
+          "probability": 0.9886004,
+          "line_number": 0
+        },
+        {
+          "word": "cosas",
+          "start": 55.83,
+          "end": 56.18,
+          "probability": 0.99474007,
+          "line_number": 0
+        },
+        {
+          "word": "para",
+          "start": 56.18,
+          "end": 56.46,
+          "probability": 0.98182046,
+          "line_number": 0
+        },
+        {
+          "word": "pagar",
+          "start": 56.46,
+          "end": 56.81,
+          "probability": 0.94265103,
+          "line_number": 0
+        },
+        {
+          "word": "el",
+          "start": 56.81,
+          "end": 56.94,
+          "probability": 0.7524936,
+          "line_number": 0
+        },
+        {
+          "word": "alquiler.",
+          "start": 56.95,
+          "end": 57.52,
+          "probability": 0.8131799,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "start": 57.56,
+      "end": 59.92,
+      "text": "And they just decided to solve it.",
+      "words": [
+        {
+          "word": "Today,",
+          "start": 57.56,
+          "end": 57.78,
+          "probability": 0.70571244,
+          "line_number": 0
+        },
+        {
+          "word": "is",
+          "start": 57.78,
+          "end": 57.81,
+          "probability": 0.6888642,
+          "line_number": 0
+        },
+        {
+          "word": "el",
+          "start": 57.89,
+          "end": 57.98,
+          "probability": 0.47607318,
+          "line_number": 0
+        },
+        {
+          "word": "multimillonario",
+          "start": 57.98,
+          "end": 58.78,
+          "probability": 0.8414481,
+          "line_number": 0
+        },
+        {
+          "word": "más",
+          "start": 58.78,
+          "end": 58.98,
+          "probability": 0.88117826,
+          "line_number": 0
+        },
+        {
+          "word": "joven",
+          "start": 59.08,
+          "end": 59.24,
+          "probability": 0.9787973,
+          "line_number": 0
+        },
+        {
+          "word": "of",
+          "start": 59.25,
+          "end": 59.41,
+          "probability": 0.98758084,
+          "line_number": 0
+        },
+        {
+          "word": "mundo.",
+          "start": 59.41,
+          "end": 59.92,
+          "probability": 0.83590937,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "start": 59.96,
+      "end": 63.6,
+      "text": "Building something that others also needed.",
+      "words": [
+        {
+          "word": "Teniendo",
+          "start": 59.96,
+          "end": 60.35,
+          "probability": 0.9628864,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 60.35,
+          "end": 60.39,
+          "probability": 0.96522254,
+          "line_number": 0
+        },
+        {
+          "word": "plataforma",
+          "start": 60.51,
+          "end": 61.05,
+          "probability": 0.93945605,
+          "line_number": 0
+        },
+        {
+          "word": "evaluada",
+          "start": 61.05,
+          "end": 61.38,
+          "probability": 0.8255433,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 61.48,
+          "end": 61.59,
+          "probability": 0.8749097,
+          "line_number": 0
+        },
+        {
+          "word": "9.000",
+          "start": 61.59,
+          "end": 62.4,
+          "probability": 0.6766184,
+          "line_number": 0
+        },
+        {
+          "word": "million",
+          "start": 62.4,
+          "end": 62.81,
+          "probability": 0.99322146,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 62.9,
+          "end": 62.94,
+          "probability": 0.99257755,
+          "line_number": 0
+        },
+        {
+          "word": "dólares.",
+          "start": 62.94,
+          "end": 63.6,
+          "probability": 0.99618995,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "start": 63.64,
+      "end": 66.72,
+      "text": "And that's the magic of indie hackers.",
+      "words": [
+        {
+          "word": "The",
+          "start": 63.64,
+          "end": 63.74,
+          "probability": 0.98383754,
+          "line_number": 0
+        },
+        {
+          "word": "industria",
+          "start": 63.74,
+          "end": 64.34,
+          "probability": 0.9863963,
+          "line_number": 0
+        },
+        {
+          "word": "you",
+          "start": 64.47,
+          "end": 64.54,
+          "probability": 0.683358,
+          "line_number": 0
+        },
+        {
+          "word": "dedió",
+          "start": 64.54,
+          "end": 64.91,
+          "probability": 0.49104252,
+          "line_number": 0
+        },
+        {
+          "word": "who",
+          "start": 64.989,
+          "end": 65.2,
+          "probability": 0.94782174,
+          "line_number": 0
+        },
+        {
+          "word": "necesitas",
+          "start": 65.2,
+          "end": 65.86,
+          "probability": 0.9092375,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 65.86,
+          "end": 66.08,
+          "probability": 0.9005551,
+          "line_number": 0
+        },
+        {
+          "word": "ronda",
+          "start": 66.08,
+          "end": 66.42,
+          "probability": 0.6978286,
+          "line_number": 0
+        },
+        {
+          "word": "set.",
+          "start": 66.44,
+          "end": 66.72,
+          "probability": 0.36853403,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "start": 66.76,
+      "end": 72.21,
+      "text": "They don't start with an idea.",
+      "words": [
+        {
+          "word": "Un",
+          "start": 66.76,
+          "end": 66.84,
+          "probability": 0.9151521,
+          "line_number": 0
+        },
+        {
+          "word": "equipo",
+          "start": 66.84,
+          "end": 67.19,
+          "probability": 0.9481671,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 67.31,
+          "end": 67.34,
+          "probability": 0.98583996,
+          "line_number": 0
+        },
+        {
+          "word": "20",
+          "start": 67.34,
+          "end": 67.72,
+          "probability": 0.82868445,
+          "line_number": 0
+        },
+        {
+          "word": "personas",
+          "start": 67.72,
+          "end": 68.18,
+          "probability": 0.9575175,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 68.28,
+          "end": 68.29,
+          "probability": 0.8124765,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 68.29,
+          "end": 68.48,
+          "probability": 0.8988339,
+          "line_number": 0
+        },
+        {
+          "word": "fiscina",
+          "start": 68.48,
+          "end": 68.92,
+          "probability": 0.5237044,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 68.92,
+          "end": 69.04,
+          "probability": 0.9858419,
+          "line_number": 0
+        },
+        {
+          "word": "el",
+          "start": 69.04,
+          "end": 69.16,
+          "probability": 0.99438155,
+          "line_number": 0
+        },
+        {
+          "word": "centro",
+          "start": 69.16,
+          "end": 69.53,
+          "probability": 0.96491516,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 69.54,
+          "end": 69.61,
+          "probability": 0.97444195,
+          "line_number": 0
+        },
+        {
+          "word": "la",
+          "start": 69.7,
+          "end": 69.78,
+          "probability": 0.9861522,
+          "line_number": 0
+        },
+        {
+          "word": "ciudad",
+          "start": 69.78,
+          "end": 70.24,
+          "probability": 0.995298,
+          "line_number": 0
+        },
+        {
+          "word": "para",
+          "start": 70.24,
+          "end": 70.57,
+          "probability": 0.8029588,
+          "line_number": 0
+        },
+        {
+          "word": "construir",
+          "start": 70.57,
+          "end": 71.3,
+          "probability": 0.9881649,
+          "line_number": 0
+        },
+        {
+          "word": "algo",
+          "start": 71.31,
+          "end": 71.64,
+          "probability": 0.99731046,
+          "line_number": 0
+        },
+        {
+          "word": "real.",
+          "start": 71.64,
+          "end": 72.21,
+          "probability": 0.9864713,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "start": 72.28,
+      "end": 76.24,
+      "text": "They start with a problem.",
+      "words": [
+        {
+          "word": "Today,",
+          "start": 72.28,
+          "end": 72.52,
+          "probability": 0.8990879,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 72.61,
+          "end": 72.71,
+          "probability": 0.9038642,
+          "line_number": 0
+        },
+        {
+          "word": "plena",
+          "start": 72.83,
+          "end": 72.98,
+          "probability": 0.8557296,
+          "line_number": 0
+        },
+        {
+          "word": "era",
+          "start": 73.11,
+          "end": 73.29,
+          "probability": 0.8792945,
+          "line_number": 0
+        },
+        {
+          "word": "donde",
+          "start": 73.29,
+          "end": 73.64,
+          "probability": 0.72251576,
+          "line_number": 0
+        },
+        {
+          "word": "la",
+          "start": 73.64,
+          "end": 73.7,
+          "probability": 0.9730137,
+          "line_number": 0
+        },
+        {
+          "word": "idea",
+          "start": 73.8,
+          "end": 74.06,
+          "probability": 0.11621114,
+          "line_number": 0
+        },
+        {
+          "word": "you",
+          "start": 74.06,
+          "end": 74.2,
+          "probability": 0.798781,
+          "line_number": 0
+        },
+        {
+          "word": "crea",
+          "start": 74.2,
+          "end": 74.48,
+          "probability": 0.90169376,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 74.48,
+          "end": 74.69,
+          "probability": 0.9549859,
+          "line_number": 0
+        },
+        {
+          "word": "aplicación",
+          "start": 74.69,
+          "end": 75.43,
+          "probability": 0.95658994,
+          "line_number": 0
+        },
+        {
+          "word": "in",
+          "start": 75.5,
+          "end": 75.6,
+          "probability": 0.9947894,
+          "line_number": 0
+        },
+        {
+          "word": "segundos.",
+          "start": 75.6,
+          "end": 76.24,
+          "probability": 0.71971536,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "start": 76.28,
+      "end": 79.04,
+      "text": "A problem that needs a solution.",
+      "words": [
+        {
+          "word": "El",
+          "start": 76.28,
+          "end": 76.38,
+          "probability": 0.9860581,
+          "line_number": 0
+        },
+        {
+          "word": "movimiento",
+          "start": 76.38,
+          "end": 76.98,
+          "probability": 0.9684109,
+          "line_number": 0
+        },
+        {
+          "word": "Indie",
+          "start": 77.11,
+          "end": 77.47,
+          "probability": 0.5799902,
+          "line_number": 0
+        },
+        {
+          "word": "Hacking",
+          "start": 77.47,
+          "end": 77.98,
+          "probability": 0.6716691,
+          "line_number": 0
+        },
+        {
+          "word": "ha",
+          "start": 77.98,
+          "end": 78.12,
+          "probability": 0.98644185,
+          "line_number": 0
+        },
+        {
+          "word": "explotado.",
+          "start": 78.12,
+          "end": 79.04,
+          "probability": 0.9470018,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "start": 79.08,
+      "end": 84.54,
+      "text": "All you need is a problem, a solution and the discipline to sit down and build it.",
+      "words": [
+        {
+          "word": "Lo",
+          "start": 79.08,
+          "end": 79.18,
+          "probability": 0.710483,
+          "line_number": 0
+        },
+        {
+          "word": "único",
+          "start": 79.18,
+          "end": 79.51,
+          "probability": 0.990314,
+          "line_number": 0
+        },
+        {
+          "word": "who",
+          "start": 79.63,
+          "end": 79.78,
+          "probability": 0.9928237,
+          "line_number": 0
+        },
+        {
+          "word": "necesitas",
+          "start": 79.91,
+          "end": 80.47,
+          "probability": 0.9502548,
+          "line_number": 0
+        },
+        {
+          "word": "is",
+          "start": 80.47,
+          "end": 80.61,
+          "probability": 0.94796634,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 80.61,
+          "end": 80.75,
+          "probability": 0.8943466,
+          "line_number": 0
+        },
+        {
+          "word": "problema,",
+          "start": 80.75,
+          "end": 81.47,
+          "probability": 0.7721454,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 81.47,
+          "end": 81.57,
+          "probability": 0.976442,
+          "line_number": 0
+        },
+        {
+          "word": "solución",
+          "start": 81.73,
+          "end": 82.4,
+          "probability": 0.9825814,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 82.4,
+          "end": 82.47,
+          "probability": 0.7330054,
+          "line_number": 0
+        },
+        {
+          "word": "la",
+          "start": 82.47,
+          "end": 82.6,
+          "probability": 0.97843677,
+          "line_number": 0
+        },
+        {
+          "word": "disciplina",
+          "start": 82.69,
+          "end": 83.33,
+          "probability": 0.95028555,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 83.33,
+          "end": 83.47,
+          "probability": 0.8848127,
+          "line_number": 0
+        },
+        {
+          "word": "sentarte",
+          "start": 83.47,
+          "end": 84.01,
+          "probability": 0.5420642,
+          "line_number": 0
+        },
+        {
+          "word": "a",
+          "start": 84.11,
+          "end": 84.11,
+          "probability": 0.33378774,
+          "line_number": 0
+        },
+        {
+          "word": "construirla.",
+          "start": 84.11,
+          "end": 84.54,
+          "probability": 0.9627065,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "start": 84.68,
+      "end": 87.76,
+      "text": "The important question is not if they succeeded.",
+      "words": [
+        {
+          "word": "The",
+          "start": 84.68,
+          "end": 84.78,
+          "probability": 0.98165196,
+          "line_number": 0
+        },
+        {
+          "word": "question",
+          "start": 84.78,
+          "end": 85.34,
+          "probability": 0.97502756,
+          "line_number": 0
+        },
+        {
+          "word": "important",
+          "start": 85.34,
+          "end": 86.03,
+          "probability": 0.94357383,
+          "line_number": 0
+        },
+        {
+          "word": "not",
+          "start": 86.03,
+          "end": 86.1,
+          "probability": 0.9325773,
+          "line_number": 0
+        },
+        {
+          "word": "is",
+          "start": 86.2,
+          "end": 86.31,
+          "probability": 0.9034213,
+          "line_number": 0
+        },
+        {
+          "word": "if",
+          "start": 86.33,
+          "end": 86.46,
+          "probability": 0.91991925,
+          "line_number": 0
+        },
+        {
+          "word": "they",
+          "start": 86.46,
+          "end": 86.81,
+          "probability": 0.73752606,
+          "line_number": 0
+        },
+        {
+          "word": "it",
+          "start": 86.81,
+          "end": 86.95,
+          "probability": 0.803846,
+          "line_number": 0
+        },
+        {
+          "word": "succeeded.",
+          "start": 86.95,
+          "end": 87.76,
+          "probability": 0.7141226,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "start": 87.8,
+      "end": 91.12,
+      "text": "The question is, why haven't you started yet?",
+      "words": [
+        {
+          "word": "The",
+          "start": 87.8,
+          "end": 87.9,
+          "probability": 0.99190193,
+          "line_number": 0
+        },
+        {
+          "word": "question",
+          "start": 87.9,
+          "end": 88.45,
+          "probability": 0.99761677,
+          "line_number": 0
+        },
+        {
+          "word": "is",
+          "start": 88.45,
+          "end": 88.5,
+          "probability": 0.9927404,
+          "line_number": 0
+        },
+        {
+          "word": "Why",
+          "start": 88.63,
+          "end": 88.89,
+          "probability": 0.51230985,
+          "line_number": 0
+        },
+        {
+          "word": "why",
+          "start": 88.94,
+          "end": 89.21,
+          "probability": 0.9654803,
+          "line_number": 0
+        },
+        {
+          "word": "you",
+          "start": 89.21,
+          "end": 89.42,
+          "probability": 0.39516363,
+          "line_number": 0
+        },
+        {
+          "word": "still",
+          "start": 89.42,
+          "end": 89.97,
+          "probability": 0.7667405,
+          "line_number": 0
+        },
+        {
+          "word": "not",
+          "start": 89.97,
+          "end": 90.11,
+          "probability": 0.98715144,
+          "line_number": 0
+        },
+        {
+          "word": "have",
+          "start": 90.11,
+          "end": 90.29,
+          "probability": 0.6716359,
+          "line_number": 0
+        },
+        {
+          "word": "started?",
+          "start": 90.46,
+          "end": 91.12,
+          "probability": 0.9501643,
+          "line_number": 0
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "start": 91.16,
+      "end": 95.44,
+      "text": "I'm David, narrator of this video and if you liked this content share it.",
+      "words": [
+        {
+          "word": "I am",
+          "start": 91.16,
+          "end": 91.31,
+          "probability": 0.890374,
+          "line_number": 0
+        },
+        {
+          "word": "David,",
+          "start": 91.31,
+          "end": 91.75,
+          "probability": 0.90537643,
+          "line_number": 0
+        },
+        {
+          "word": "narrator",
+          "start": 91.75,
+          "end": 92.25,
+          "probability": 0.923005,
+          "line_number": 0
+        },
+        {
+          "word": "from",
+          "start": 92.25,
+          "end": 92.37,
+          "probability": 0.93746024,
+          "line_number": 0
+        },
+        {
+          "word": "this",
+          "start": 92.37,
+          "end": 92.58,
+          "probability": 0.9752731,
+          "line_number": 0
+        },
+        {
+          "word": "video",
+          "start": 92.68,
+          "end": 92.94,
+          "probability": 0.6795076,
+          "line_number": 0
+        },
+        {
+          "word": "and",
+          "start": 92.94,
+          "end": 93,
+          "probability": 0.76075697,
+          "line_number": 0
+        },
+        {
+          "word": "opened",
+          "start": 93,
+          "end": 93.12,
+          "probability": 0.9033024,
+          "line_number": 0
+        },
+        {
+          "word": "you",
+          "start": 93.12,
+          "end": 93.23,
+          "probability": 0.9859114,
+          "line_number": 0
+        },
+        {
+          "word": "liked",
+          "start": 93.26,
+          "end": 93.61,
+          "probability": 0.9626009,
+          "line_number": 0
+        },
+        {
+          "word": "this",
+          "start": 93.61,
+          "end": 93.86,
+          "probability": 0.29785818,
+          "line_number": 0
+        },
+        {
+          "word": "content",
+          "start": 93.86,
+          "end": 94.43,
+          "probability": 0.9916258,
+          "line_number": 0
+        },
+        {
+          "word": "share it.",
+          "start": 94.43,
+          "end": 95.44,
+          "probability": 0.84237576,
+          "line_number": 0
+        }
+      ]
+    }
+  ]
+}

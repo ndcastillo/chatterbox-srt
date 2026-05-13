@@ -1,0 +1,508 @@
+{
+  "segments": [
+    {
+      "id": "1",
+      "start": 0.04,
+      "end": 6.009,
+      "duration": 5.969,
+      "raw_generated_duration": 10.96,
+      "speech_duration": 10.428458333333333,
+      "saved_duration": 10.428458333333333,
+      "duration_delta": 4.459458333333333,
+      "speech_duration_delta": 4.459458333333333,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Il y a un type qui, en 2014, a ouvert son ordinateur portable dans un café en Thaïlande et a créé « Nomad List ».",
+      "audio": "output-srt/segment_000_000.04-006.01.wav"
+    },
+    {
+      "id": "2",
+      "start": 6.28,
+      "end": 8.96,
+      "duration": 2.6800000000000006,
+      "raw_generated_duration": 4.28,
+      "speech_duration": 3.913291666666667,
+      "saved_duration": 3.913291666666667,
+      "duration_delta": 1.2332916666666662,
+      "speech_duration_delta": 1.2332916666666662,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Sans équipe, sans investisseurs, sans bureau,",
+      "audio": "output-srt/segment_001_006.28-008.96.wav"
+    },
+    {
+      "id": "3",
+      "start": 9.0,
+      "end": 12.15,
+      "duration": 3.1500000000000004,
+      "raw_generated_duration": 5.64,
+      "speech_duration": 5.134708333333333,
+      "saved_duration": 5.134708333333333,
+      "duration_delta": 1.9847083333333329,
+      "speech_duration_delta": 1.9847083333333329,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "et aujourd’hui, il génère près de 3 millions de dollars par an.",
+      "audio": "output-srt/segment_002_009.00-012.15.wav"
+    },
+    {
+      "id": "4",
+      "start": 12.199,
+      "end": 15.72,
+      "duration": 3.521000000000001,
+      "raw_generated_duration": 6.52,
+      "speech_duration": 5.986791666666667,
+      "saved_duration": 5.986791666666667,
+      "duration_delta": 2.465791666666666,
+      "speech_duration_delta": 2.465791666666666,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Aujourd’hui, dans les grands mythes d’Internet : les Indie Hackers.",
+      "audio": "output-srt/segment_003_012.20-015.72.wav"
+    },
+    {
+      "id": "5",
+      "start": 15.759,
+      "end": 22.96,
+      "duration": 7.2010000000000005,
+      "raw_generated_duration": 12.88,
+      "speech_duration": 11.989166666666666,
+      "saved_duration": 11.989166666666666,
+      "duration_delta": 4.788166666666665,
+      "speech_duration_delta": 4.788166666666665,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Il existe toute une génération de développeurs qui ont décidé qu’ils n’avaient pas besoin de demander la permission pour construire leur entreprise.",
+      "audio": "output-srt/segment_004_015.76-022.96.wav"
+    },
+    {
+      "id": "6",
+      "start": 23.0,
+      "end": 26.96,
+      "duration": 3.960000000000001,
+      "raw_generated_duration": 7.4,
+      "speech_duration": 6.848083333333333,
+      "saved_duration": 6.848083333333333,
+      "duration_delta": 2.8880833333333324,
+      "speech_duration_delta": 2.8880833333333324,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Ils ne lèvent pas de fonds, ne cherchent pas de cofondateurs, ne préparent pas de pitch decks.",
+      "audio": "output-srt/segment_005_023.00-026.96.wav"
+    },
+    {
+      "id": "7",
+      "start": 27.0,
+      "end": 30.239,
+      "duration": 3.2390000000000008,
+      "raw_generated_duration": 6.48,
+      "speech_duration": 5.589875,
+      "saved_duration": 5.589875,
+      "duration_delta": 2.3508749999999994,
+      "speech_duration_delta": 2.3508749999999994,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Ils écrivent du code, lancent rapidement et encaissent dès le premier jour.",
+      "audio": "output-srt/segment_006_027.00-030.24.wav"
+    },
+    {
+      "id": "8",
+      "start": 30.28,
+      "end": 33.679,
+      "duration": 3.399000000000001,
+      "raw_generated_duration": 5.76,
+      "speech_duration": 5.272625,
+      "saved_duration": 5.272625,
+      "duration_delta": 1.8736249999999988,
+      "speech_duration_delta": 1.8736249999999988,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Et si ça ne fonctionne pas, ils lancent autre chose la semaine suivante.",
+      "audio": "output-srt/segment_007_030.28-033.68.wav"
+    },
+    {
+      "id": "9",
+      "start": 33.719,
+      "end": 36.399,
+      "duration": 2.6799999999999997,
+      "raw_generated_duration": 3.6,
+      "speech_duration": 3.1261666666666668,
+      "saved_duration": 3.1261666666666668,
+      "duration_delta": 0.44616666666666704,
+      "speech_duration_delta": 0.44616666666666704,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "C’est un test de produit accéléré.",
+      "audio": "output-srt/segment_008_033.72-036.40.wav"
+    },
+    {
+      "id": "10",
+      "start": 36.439,
+      "end": 40.95,
+      "duration": 4.511000000000003,
+      "raw_generated_duration": 5.72,
+      "speech_duration": 5.168666666666667,
+      "saved_duration": 5.168666666666667,
+      "duration_delta": 0.657666666666664,
+      "speech_duration_delta": 0.657666666666664,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Par exemple, Marc Lou lance un nouveau produit toutes les quelques semaines.",
+      "audio": "output-srt/segment_009_036.44-040.95.wav"
+    },
+    {
+      "id": "11",
+      "start": 41.0,
+      "end": 45.289,
+      "duration": 4.2890000000000015,
+      "raw_generated_duration": 8.48,
+      "speech_duration": 7.7595833333333335,
+      "saved_duration": 7.7595833333333335,
+      "duration_delta": 3.470583333333332,
+      "speech_duration_delta": 3.470583333333332,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Johnny FD a quitté son emploi en entreprise et vit désormais de ses propres projets.",
+      "audio": "output-srt/segment_010_041.00-045.29.wav"
+    },
+    {
+      "id": "12",
+      "start": 45.399,
+      "end": 50.159,
+      "duration": 4.759999999999998,
+      "raw_generated_duration": 6.0,
+      "speech_duration": 5.518458333333333,
+      "saved_duration": 5.518458333333333,
+      "duration_delta": 0.7584583333333352,
+      "speech_duration_delta": 0.7584583333333352,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Shayne Coplan avait à peine 22 ans lorsqu’il a fondé « Polymarket ».",
+      "audio": "output-srt/segment_011_045.40-050.16.wav"
+    },
+    {
+      "id": "13",
+      "start": 50.2,
+      "end": 54.079,
+      "duration": 3.878999999999998,
+      "raw_generated_duration": 7.12,
+      "speech_duration": 6.576208333333334,
+      "saved_duration": 6.576208333333334,
+      "duration_delta": 2.697208333333336,
+      "speech_duration_delta": 2.697208333333336,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Seul, en programmant depuis la salle de bain de son appartement à New York.",
+      "audio": "output-srt/segment_012_050.20-054.08.wav"
+    },
+    {
+      "id": "14",
+      "start": 54.119,
+      "end": 57.52,
+      "duration": 3.4010000000000034,
+      "raw_generated_duration": 5.72,
+      "speech_duration": 5.22325,
+      "saved_duration": 5.22325,
+      "duration_delta": 1.8222499999999968,
+      "speech_duration_delta": 1.8222499999999968,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Sans un sou, et en vendant ses affaires pour payer le loyer.",
+      "audio": "output-srt/segment_013_054.12-057.52.wav"
+    },
+    {
+      "id": "15",
+      "start": 57.56,
+      "end": 59.92,
+      "duration": 2.3599999999999994,
+      "raw_generated_duration": 4.44,
+      "speech_duration": 3.849291666666667,
+      "saved_duration": 3.849291666666667,
+      "duration_delta": 1.4892916666666673,
+      "speech_duration_delta": 1.4892916666666673,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Aujourd’hui, c’est le plus jeune milliardaire du monde.",
+      "audio": "output-srt/segment_014_057.56-059.92.wav"
+    },
+    {
+      "id": "16",
+      "start": 59.96,
+      "end": 63.6,
+      "duration": 3.6400000000000006,
+      "raw_generated_duration": 5.4,
+      "speech_duration": 4.8624583333333335,
+      "saved_duration": 4.8624583333333335,
+      "duration_delta": 1.222458333333333,
+      "speech_duration_delta": 1.222458333333333,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Avec une plateforme valorisée à 9 milliards de dollars.",
+      "audio": "output-srt/segment_015_059.96-063.60.wav"
+    },
+    {
+      "id": "17",
+      "start": 63.64,
+      "end": 66.719,
+      "duration": 3.0789999999999935,
+      "raw_generated_duration": 5.44,
+      "speech_duration": 4.936333333333334,
+      "saved_duration": 4.936333333333334,
+      "duration_delta": 1.8573333333333402,
+      "speech_duration_delta": 1.8573333333333402,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "L’industrie t’a fait croire que tu avais besoin d’un tour de financement seed,",
+      "audio": "output-srt/segment_016_063.64-066.72.wav"
+    },
+    {
+      "id": "18",
+      "start": 66.76,
+      "end": 72.209,
+      "duration": 5.448999999999998,
+      "raw_generated_duration": 7.8,
+      "speech_duration": 7.298708333333333,
+      "saved_duration": 7.298708333333333,
+      "duration_delta": 1.8497083333333348,
+      "speech_duration_delta": 1.8497083333333348,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "d’une équipe de 20 personnes et d’un bureau en centre-ville pour construire quelque chose de réel.",
+      "audio": "output-srt/segment_017_066.76-072.21.wav"
+    },
+    {
+      "id": "19",
+      "start": 72.28,
+      "end": 76.239,
+      "duration": 3.959000000000003,
+      "raw_generated_duration": 6.72,
+      "speech_duration": 6.253875,
+      "saved_duration": 6.253875,
+      "duration_delta": 2.2948749999999967,
+      "speech_duration_delta": 2.2948749999999967,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Aujourd’hui, en pleine époque où l’IA peut te créer une application en quelques secondes,",
+      "audio": "output-srt/segment_018_072.28-076.24.wav"
+    },
+    {
+      "id": "20",
+      "start": 76.28,
+      "end": 79.04,
+      "duration": 2.760000000000005,
+      "raw_generated_duration": 3.48,
+      "speech_duration": 2.9759583333333333,
+      "saved_duration": 2.9759583333333333,
+      "duration_delta": 0.21595833333332815,
+      "speech_duration_delta": 0.21595833333332815,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "le mouvement Indie Hacking a explosé.",
+      "audio": "output-srt/segment_019_076.28-079.04.wav"
+    },
+    {
+      "id": "21",
+      "start": 79.079,
+      "end": 84.54,
+      "duration": 5.461000000000013,
+      "raw_generated_duration": 9.12,
+      "speech_duration": 8.462,
+      "saved_duration": 8.462,
+      "duration_delta": 3.000999999999987,
+      "speech_duration_delta": 3.000999999999987,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Tout ce dont tu as besoin, c’est d’un problème, d’une solution et de la discipline de t’asseoir pour la construire.",
+      "audio": "output-srt/segment_020_079.08-084.54.wav"
+    },
+    {
+      "id": "22",
+      "start": 84.68,
+      "end": 87.76,
+      "duration": 3.0799999999999983,
+      "raw_generated_duration": 4.56,
+      "speech_duration": 3.997875,
+      "saved_duration": 3.997875,
+      "duration_delta": 0.9178750000000018,
+      "speech_duration_delta": 0.9178750000000018,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.0,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "La vraie question n’est pas de savoir s’ils y sont arrivés.",
+      "audio": "output-srt/segment_021_084.68-087.76.wav"
+    },
+    {
+      "id": "23",
+      "start": 87.799,
+      "end": 91.12,
+      "duration": 3.320999999999998,
+      "raw_generated_duration": 6.2,
+      "speech_duration": 5.6465,
+      "saved_duration": 5.6465,
+      "duration_delta": 2.3255000000000017,
+      "speech_duration_delta": 2.3255000000000017,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "La question, c’est : pourquoi toi, tu n’as toujours pas commencé ?",
+      "audio": "output-srt/segment_022_087.80-091.12.wav"
+    },
+    {
+      "id": "24",
+      "start": 91.159,
+      "end": 95.439,
+      "duration": 4.279999999999987,
+      "raw_generated_duration": 7.76,
+      "speech_duration": 7.194083333333333,
+      "saved_duration": 7.194083333333333,
+      "duration_delta": 2.9140833333333465,
+      "speech_duration_delta": 2.9140833333333465,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.15,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Je suis David, le narrateur de cette vidéo, et si ce contenu t’a plu, partage-le.",
+      "audio": "output-srt/segment_023_091.16-095.44.wav"
+    }
+  ]
+}

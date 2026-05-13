@@ -1,0 +1,508 @@
+{
+  "segments": [
+    {
+      "id": "1",
+      "start": 0.04,
+      "end": 6.009,
+      "duration": 5.969,
+      "raw_generated_duration": 7.88,
+      "speech_duration": 7.352916666666666,
+      "saved_duration": 7.352916666666666,
+      "duration_delta": 1.383916666666666,
+      "speech_duration_delta": 1.383916666666666,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "2014年、タイのカフェでノートパソコンを開き、「Nomad List」を作った男がいた。",
+      "audio": "output-srt-jp/segment_000_000.04-006.01.wav"
+    },
+    {
+      "id": "2",
+      "start": 6.28,
+      "end": 8.96,
+      "duration": 2.6800000000000006,
+      "raw_generated_duration": 3.92,
+      "speech_duration": 3.346041666666667,
+      "saved_duration": 3.346041666666667,
+      "duration_delta": 0.6660416666666662,
+      "speech_duration_delta": 0.6660416666666662,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "チームも、投資家も、オフィスもなし。",
+      "audio": "output-srt-jp/segment_001_006.28-008.96.wav"
+    },
+    {
+      "id": "3",
+      "start": 9.0,
+      "end": 12.15,
+      "duration": 3.1500000000000004,
+      "raw_generated_duration": 4.56,
+      "speech_duration": 4.202416666666666,
+      "saved_duration": 4.202416666666666,
+      "duration_delta": 1.052416666666666,
+      "speech_duration_delta": 1.052416666666666,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "そして今では、年間およそ300万ドルを売り上げている。",
+      "audio": "output-srt-jp/segment_002_009.00-012.15.wav"
+    },
+    {
+      "id": "4",
+      "start": 12.199,
+      "end": 15.72,
+      "duration": 3.521000000000001,
+      "raw_generated_duration": 5.52,
+      "speech_duration": 5.003125,
+      "saved_duration": 5.003125,
+      "duration_delta": 1.482124999999999,
+      "speech_duration_delta": 1.482124999999999,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.5,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "今日のテーマは、インターネット界の偉大な神話、Indie Hackers。",
+      "audio": "output-srt-jp/segment_003_012.20-015.72.wav"
+    },
+    {
+      "id": "5",
+      "start": 15.759,
+      "end": 22.96,
+      "duration": 7.2010000000000005,
+      "raw_generated_duration": 7.12,
+      "speech_duration": 6.590333333333334,
+      "saved_duration": 7.201,
+      "duration_delta": -8.881784197001252e-16,
+      "speech_duration_delta": -0.6106666666666669,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.5,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "ビジネスを作るために誰かの許可を求める必要はないと決めた、開発者たちの世代がいる。",
+      "audio": "output-srt-jp/segment_004_015.76-022.96.wav"
+    },
+    {
+      "id": "6",
+      "start": 23.0,
+      "end": 26.96,
+      "duration": 3.960000000000001,
+      "raw_generated_duration": 6.52,
+      "speech_duration": 5.895416666666667,
+      "saved_duration": 5.895416666666667,
+      "duration_delta": 1.935416666666666,
+      "speech_duration_delta": 1.935416666666666,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "彼らは資金調達をせず、共同創業者を探さず、ピッチ資料も作らない。",
+      "audio": "output-srt-jp/segment_005_023.00-026.96.wav"
+    },
+    {
+      "id": "7",
+      "start": 27.0,
+      "end": 30.239,
+      "duration": 3.2390000000000008,
+      "raw_generated_duration": 5.0,
+      "speech_duration": 4.457208333333333,
+      "saved_duration": 4.457208333333333,
+      "duration_delta": 1.2182083333333322,
+      "speech_duration_delta": 1.2182083333333322,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "コードを書き、素早くリリースし、初日から収益を得る。",
+      "audio": "output-srt-jp/segment_006_027.00-030.24.wav"
+    },
+    {
+      "id": "8",
+      "start": 30.28,
+      "end": 33.679,
+      "duration": 3.399000000000001,
+      "raw_generated_duration": 4.84,
+      "speech_duration": 4.30125,
+      "saved_duration": 4.30125,
+      "duration_delta": 0.9022499999999987,
+      "speech_duration_delta": 0.9022499999999987,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "うまくいかなければ、翌週には別のものをリリースする。",
+      "audio": "output-srt-jp/segment_007_030.28-033.68.wav"
+    },
+    {
+      "id": "9",
+      "start": 33.719,
+      "end": 36.399,
+      "duration": 2.6799999999999997,
+      "raw_generated_duration": 3.8,
+      "speech_duration": 2.796625,
+      "saved_duration": 2.796625,
+      "duration_delta": 0.11662500000000042,
+      "speech_duration_delta": 0.11662500000000042,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "これは、加速されたプロダクト検証だ。",
+      "audio": "output-srt-jp/segment_008_033.72-036.40.wav"
+    },
+    {
+      "id": "10",
+      "start": 36.439,
+      "end": 40.95,
+      "duration": 4.511000000000003,
+      "raw_generated_duration": 6.44,
+      "speech_duration": 5.756708333333333,
+      "saved_duration": 5.756708333333333,
+      "duration_delta": 1.2457083333333303,
+      "speech_duration_delta": 1.2457083333333303,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "たとえば、Marc Louは数週間ごとに新しいプロダクトをリリースしている。",
+      "audio": "output-srt-jp/segment_009_036.44-040.95.wav"
+    },
+    {
+      "id": "11",
+      "start": 41.0,
+      "end": 45.289,
+      "duration": 4.2890000000000015,
+      "raw_generated_duration": 6.12,
+      "speech_duration": 5.593958333333333,
+      "saved_duration": 5.593958333333333,
+      "duration_delta": 1.3049583333333317,
+      "speech_duration_delta": 1.3049583333333317,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Johnny FDは会社員の仕事を辞め、今では自分のプロジェクトだけで生活している。",
+      "audio": "output-srt-jp/segment_010_041.00-045.29.wav"
+    },
+    {
+      "id": "12",
+      "start": 45.399,
+      "end": 50.159,
+      "duration": 4.759999999999998,
+      "raw_generated_duration": 5.8,
+      "speech_duration": 5.208291666666667,
+      "saved_duration": 5.208291666666667,
+      "duration_delta": 0.44829166666666875,
+      "speech_duration_delta": 0.44829166666666875,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.35,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Shayne Coplanは、「Polymarket」を創業したとき、まだ22歳だった。",
+      "audio": "output-srt-jp/segment_011_045.40-050.16.wav"
+    },
+    {
+      "id": "13",
+      "start": 50.2,
+      "end": 54.079,
+      "duration": 3.878999999999998,
+      "raw_generated_duration": 4.92,
+      "speech_duration": 4.428125,
+      "saved_duration": 4.428125,
+      "duration_delta": 0.5491250000000019,
+      "speech_duration_delta": 0.5491250000000019,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "ニューヨークのアパートのバスルームから、たった一人でコードを書いていた。",
+      "audio": "output-srt-jp/segment_012_050.20-054.08.wav"
+    },
+    {
+      "id": "14",
+      "start": 54.119,
+      "end": 57.52,
+      "duration": 3.4010000000000034,
+      "raw_generated_duration": 5.96,
+      "speech_duration": 4.674166666666666,
+      "saved_duration": 4.674166666666666,
+      "duration_delta": 1.273166666666663,
+      "speech_duration_delta": 1.273166666666663,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.35,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "一文無しで、家賃を払うために自分の持ち物を売っていた。",
+      "audio": "output-srt-jp/segment_013_054.12-057.52.wav"
+    },
+    {
+      "id": "15",
+      "start": 57.56,
+      "end": 59.92,
+      "duration": 2.3599999999999994,
+      "raw_generated_duration": 4.16,
+      "speech_duration": 2.64,
+      "saved_duration": 2.64,
+      "duration_delta": 0.2800000000000007,
+      "speech_duration_delta": 0.2800000000000007,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "今では、世界で最も若いビリオネアだ。",
+      "audio": "output-srt-jp/segment_014_057.56-059.92.wav"
+    },
+    {
+      "id": "16",
+      "start": 59.96,
+      "end": 63.6,
+      "duration": 3.6400000000000006,
+      "raw_generated_duration": 5.44,
+      "speech_duration": 4.911666666666667,
+      "saved_duration": 4.911666666666667,
+      "duration_delta": 1.2716666666666665,
+      "speech_duration_delta": 1.2716666666666665,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "彼のプラットフォームの評価額は90億ドルに達している。",
+      "audio": "output-srt-jp/segment_015_059.96-063.60.wav"
+    },
+    {
+      "id": "17",
+      "start": 63.64,
+      "end": 66.719,
+      "duration": 3.0789999999999935,
+      "raw_generated_duration": 5.32,
+      "speech_duration": 4.798333333333333,
+      "saved_duration": 4.798333333333333,
+      "duration_delta": 1.7193333333333394,
+      "speech_duration_delta": 1.7193333333333394,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "業界は君に、シードラウンドの資金調達が必要だと思い込ませてきた。",
+      "audio": "output-srt-jp/segment_016_063.64-066.72.wav"
+    },
+    {
+      "id": "18",
+      "start": 66.76,
+      "end": 72.209,
+      "duration": 5.448999999999998,
+      "raw_generated_duration": 6.04,
+      "speech_duration": 5.3562916666666665,
+      "saved_duration": 5.449,
+      "duration_delta": 1.7763568394002505e-15,
+      "speech_duration_delta": -0.09270833333333162,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.5,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "20人のチームと、街の中心にあるオフィスがなければ、本物は作れないと。",
+      "audio": "output-srt-jp/segment_017_066.76-072.21.wav"
+    },
+    {
+      "id": "19",
+      "start": 72.28,
+      "end": 76.239,
+      "duration": 3.959000000000003,
+      "raw_generated_duration": 4.2,
+      "speech_duration": 3.695708333333333,
+      "saved_duration": 3.959,
+      "duration_delta": -3.1086244689504383e-15,
+      "speech_duration_delta": -0.26329166666667003,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.5,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "でも今は、AIが数秒でアプリを作れる時代だ。",
+      "audio": "output-srt-jp/segment_018_072.28-076.24.wav"
+    },
+    {
+      "id": "20",
+      "start": 76.28,
+      "end": 79.04,
+      "duration": 2.760000000000005,
+      "raw_generated_duration": 4.28,
+      "speech_duration": 3.798625,
+      "saved_duration": 3.798625,
+      "duration_delta": 1.0386249999999948,
+      "speech_duration_delta": 1.0386249999999948,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.5,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "Indie Hackingのムーブメントは爆発的に広がっている。",
+      "audio": "output-srt-jp/segment_019_076.28-079.04.wav"
+    },
+    {
+      "id": "21",
+      "start": 79.079,
+      "end": 84.54,
+      "duration": 5.461000000000013,
+      "raw_generated_duration": 6.8,
+      "speech_duration": 5.766958333333333,
+      "saved_duration": 5.766958333333333,
+      "duration_delta": 0.30595833333332045,
+      "speech_duration_delta": 0.30595833333332045,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.5,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "必要なのは、問題、解決策、そしてそれを作るために座って取り組む規律だけだ。",
+      "audio": "output-srt-jp/segment_020_079.08-084.54.wav"
+    },
+    {
+      "id": "22",
+      "start": 84.68,
+      "end": 87.76,
+      "duration": 3.0799999999999983,
+      "raw_generated_duration": 3.72,
+      "speech_duration": 3.2468333333333335,
+      "saved_duration": 3.2468333333333335,
+      "duration_delta": 0.16683333333333517,
+      "speech_duration_delta": 0.16683333333333517,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "重要な問いは、彼らが成功したかどうかではない。",
+      "audio": "output-srt-jp/segment_021_084.68-087.76.wav"
+    },
+    {
+      "id": "23",
+      "start": 87.799,
+      "end": 91.12,
+      "duration": 3.320999999999998,
+      "raw_generated_duration": 4.56,
+      "speech_duration": 3.9421666666666666,
+      "saved_duration": 3.9421666666666666,
+      "duration_delta": 0.6211666666666686,
+      "speech_duration_delta": 0.6211666666666686,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.65,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "本当の問いは、なぜ君はまだ始めていないのか、ということだ。",
+      "audio": "output-srt-jp/segment_022_087.80-091.12.wav"
+    },
+    {
+      "id": "24",
+      "start": 91.159,
+      "end": 95.439,
+      "duration": 4.279999999999987,
+      "raw_generated_duration": 5.4,
+      "speech_duration": 4.890458333333333,
+      "saved_duration": 4.890458333333333,
+      "duration_delta": 0.6104583333333462,
+      "speech_duration_delta": 0.6104583333333462,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2,
+        "cfg_weight": 0.35,
+        "exaggeration": 0.5,
+        "min_p": 0.05
+      },
+      "text": "僕はこの動画のナレーター、David。気に入ったら、ぜひシェアしてほしい。",
+      "audio": "output-srt-jp/segment_023_091.16-095.44.wav"
+    }
+  ]
+}
