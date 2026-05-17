@@ -1,316 +1,218 @@
-![Chatterbox Turbo Image](./Chatterbox-Turbo.jpg)
+# Chatterbox Voice Cloning con SRT
 
+Herramienta para generar audio clonado a partir de archivos de subtítulos SRT.
 
-# Chatterbox TTS
+## Instalación
 
-[![Alt Text](https://img.shields.io/badge/listen-demo_samples-blue)](https://resemble-ai.github.io/chatterbox_turbo_demopage/)
-[![Alt Text](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-sm.svg)](https://huggingface.co/spaces/ResembleAI/chatterbox-turbo-demo)
-[![Alt Text](https://static-public.podonos.com/badges/insight-on-pdns-sm-dark.svg)](https://podonos.com/resembleai/chatterbox)
-[![Discord](https://img.shields.io/discord/1377773249798344776?label=join%20discord&logo=discord&style=flat)](https://discord.gg/rJq9cRJBJ6)
-
-*Made with ♥️ by* <a href="https://resemble.ai" target="_blank"><img width="100" alt="resemble-logo-horizontal" src="https://github.com/user-attachments/assets/35cf756b-3506-4943-9c72-c05ddfa4e525" /></a>
-
-**Chatterbox** is a family of three state-of-the-art, open-source text-to-speech models by Resemble AI.
-
-We are excited to introduce **Chatterbox-Turbo**, our most efficient model yet. Built on a streamlined 350M parameter architecture, **Turbo** delivers high-quality speech with less compute and VRAM than our previous models. We have also distilled the speech-token-to-mel decoder, previously a bottleneck, reducing generation from 10 steps to just **one**, while retaining high-fidelity audio output.
-
-**Paralinguistic tags** are now native to the Turbo model, allowing you to use `[cough]`, `[laugh]`, `[chuckle]`, and more to add distinct realism. While Turbo was built primarily for low-latency voice agents, it excels at narration and creative workflows.
-
-If you like the model but need to scale or tune it for higher accuracy, check out our competitively priced TTS service (<a href="https://resemble.ai">link</a>). It delivers reliable performance with ultra-low latency of sub 200ms—ideal for production use in agents, applications, or interactive media.
-
-<img width="1200" height="600" alt="Podonos Turbo Eval" src="https://storage.googleapis.com/chatterbox-demo-samples/turbo/podonos_turbo.png" />
-
-### ⚡ Model Zoo
-
-Choose the right model for your application.
-
-| Model                                                                                                           | Size | Languages | Key Features                                            | Best For                                     | 🤗                                                                  | Examples |
-|:----------------------------------------------------------------------------------------------------------------| :--- | :--- |:--------------------------------------------------------|:---------------------------------------------|:--------------------------------------------------------------------------| :--- |
-| **Chatterbox-Turbo**                                                                                            | **350M** | **English** | Paralinguistic Tags (`[laugh]`), Lower Compute and VRAM | Zero-shot voice agents,  Production          | [Demo](https://huggingface.co/spaces/ResembleAI/chatterbox-turbo-demo)        | [Listen](https://resemble-ai.github.io/chatterbox_turbo_demopage/) |
-| Chatterbox-Multilingual [(Language list)](#supported-languages)                                                 | 500M | 23+ | Zero-shot cloning, Multiple Languages                   | Global applications, Localization            | [Demo](https://huggingface.co/spaces/ResembleAI/Chatterbox-Multilingual-TTS) | [Listen](https://resemble-ai.github.io/chatterbox_demopage/) |
-| Chatterbox [(Tips and Tricks)](#original-chatterbox-tips)                                                       | 500M | English | CFG & Exaggeration tuning                               | General zero-shot TTS with creative controls | [Demo](https://huggingface.co/spaces/ResembleAI/Chatterbox)              | [Listen](https://resemble-ai.github.io/chatterbox_demopage/) |
-
-## Installation
-```shell
+```bash
 pip install chatterbox-tts
 ```
 
-Alternatively, you can install from source:
-```shell
-# conda create -yn chatterbox python=3.11
-# conda activate chatterbox
+## Uso del CLI
 
-git clone https://github.com/resemble-ai/chatterbox.git
-cd chatterbox
-pip install -e .
-```
-We developed and tested Chatterbox on Python 3.11 on Debian 11 OS; the versions of the dependencies are pinned in `pyproject.toml` to ensure consistency. You can modify the code or dependencies in this installation mode.
+El script `clon-voice-srt.py` genera archivos de audio WAV desde subtítulos SRT con control avanzado de timing y calidad.
 
-## Usage
+### Sintaxis básica
 
-### CLI usage
-
-This repository includes local helper scripts for generating one WAV file per subtitle segment.
-The default reference voice is `assets/audio/voice-reference.wav`.
-
-### Generate from JSON subtitles
-
-Use `clon-voice.py` when your subtitles are in JSON format:
-
-```shell
-python3 clon-voice.py
+```bash
+python3 clon-voice-srt.py [opciones]
 ```
 
-Custom paths:
+## Opciones principales
 
-```shell
-python3 clon-voice.py \
-  --subtitles assets/subtitles/subtitles_video.json \
-  --voice assets/audio/voice-reference.wav \
+### Archivos de entrada y salida
+- `--subtitles`: Archivo SRT de subtítulos (por defecto: `./assets/subtitles/subtitles_video_fr.srt`)
+- `--voice`: Archivo de voz de referencia WAV (por defecto: `./assets/audio/voice-reference.wav`)
+- `--output`: Directorio de salida (por defecto: `./output-srt`)
+
+### Selección de modelo
+- `--model`: Modelo a usar (`turbo` o `multilingual`)
+  - `turbo`: Solo inglés, más rápido y eficiente (por defecto)
+  - `multilingual`: Soporte para 23+ idiomas
+
+### Control de idioma (solo modo multilingual)
+- `--language-id`: Código de idioma (ej: `en`, `es`, `fr`, `de`)
+- `--multilingual-t3-model`: Checkpoint específico (ej: `v3`)
+
+### Control de generación
+- `--attempts-per-segment`: Número de intentos por segmento (por defecto: 3)
+- `--temperature`: Control de creatividad (por defecto: 0.8)
+- `--top-p`: Control de muestreo (por defecto: 0.95)
+- `--top-k`: Límite de tokens candidatos (por defecto: 1000)
+- `--repetition-penalty`: Penalización por repetición (por defecto: 1.2)
+
+### Control de acento y expresividad (solo multilingual)
+- `--cfg-weight` / `--accent-strength`: Fuerza del acento (0.0-1.5, por defecto: 0.5)
+  - Valores altos siguen más la voz de referencia
+  - Valores bajos siguen más el idioma seleccionado
+- `--exaggeration`: Control de expresividad (por defecto: 0.5)
+- `--min-p`: Control de muestreo mínimo (por defecto: 0.05)
+
+### Control de silencio
+- `--keep-silence`: Mantener silencios originales del modelo
+- `--silence-threshold-ratio`: Umbral para detectar silencio (por defecto: 0.02)
+- `--trim-padding`: Margen de silencio en segundos (por defecto: 0.05)
+
+## Ejemplos de uso
+
+### Uso básico (modelo Turbo, inglés)
+```bash
+python3 clon-voice-srt.py
+```
+
+### Con archivos personalizados en ingles
+```bash
+python3 clon-voice-srt.py \
+  --subtitles assets/subtitles/subtitles_video_en.srt \
+  --voice assets/audio/voice-reference-en.wav \
   --output output
 ```
 
-Use a different text field from the JSON, for example English text:
-
-```shell
-python3 clon-voice.py --text-key text_en
-```
-
-### Generate from SRT subtitles
-
-Use `clon-voice-str.py` when your subtitles are in `.srt` format:
-
-```shell
-python3 clon-voice-str.py
-```
-
-By default it reads:
-
-```text
-assets/subtitles/subtitles_video_en.srt
-```
-
-and writes:
-
-```text
-output-srt/
-```
-
-Custom SRT and output folder:
-
-```shell
-python3 clon-voice-str.py \
-  --subtitles assets/subtitles/subtitles_video_es.srt \
+#### Predeterminado
+```bash
+python3 clon-voice-srt.py \
+  --subtitles assets/subtitles/subtitles_video.en.srt \
   --voice assets/audio/voice-reference.wav \
-  --output output-srt-es
+  --cfg-weight 0 \
+  --output output.en
 ```
 
-### Timing controls
-
-The SRT script does not stretch or compress speech, because that changes pitch. Instead it trims edge silence, tries multiple natural generations, and pads with silence if the generated speech is shorter than the subtitle window.
-
-Try more generations per segment when some clips are still too long:
-
-```shell
-python3 clon-voice-str.py --attempts-per-segment 5
-```
-
-Keep the model's original leading/trailing silence:
-
-```shell
-python3 clon-voice-str.py --keep-silence
-```
-
-Adjust silence trimming:
-
-```shell
-python3 clon-voice-str.py \
-  --silence-threshold-ratio 0.03 \
-  --trim-padding 0.03
-```
-
-### Accent controls
-
-`ChatterboxTurboTTS` is English-only and does not expose direct accent controls. For accent/language control, use the multilingual model:
-
-```shell
-python3 clon-voice-str.py \
+### Modo multilingüe en ingles
+```bash
+python3 clon-voice-srt.py \
   --model multilingual \
   --language-id en \
-  --accent-strength 0.3
+  --subtitles assets/subtitles/subtitles_video_en.srt \
+  --output output-en
 ```
 
-Lower `--accent-strength` follows the selected language tag more. Higher values follow the reference voice/accent more.
-
-Spanish subtitles with Spanish language conditioning:
-
-```shell
-python3 clon-voice-str.py \
+### Francés con checkpoint v3
+```bash
+python3 clon-voice-srt.py \
   --model multilingual \
-  --language-id es \
-  --subtitles assets/subtitles/subtitles_video_es.srt \
-  --output output-srt-es
-```
-
-Optional multilingual v3 checkpoint:
-
-```shell
-python3 clon-voice-str.py \
-  --model multilingual \
+  --language-id fr \
   --multilingual-t3-model v3 \
-  --language-id es
+  --subtitles assets/subtitles/subtitles_video_en.srt 
 ```
 
-### Duration-match variant
-
-Use `clon-voice-4.py` to generate several natural attempts per segment and keep the one closest to each target duration:
-
-```shell
-python3 clon-voice-4.py
+### Control de acento y expresividad
+```bash
+python3 clon-voice-srt.py \
+  --model multilingual \
+  --language-id en \
+  --accent-strength 0.3 \
+  --exaggeration 0.7
 ```
 
-More attempts:
-
-```shell
-python3 clon-voice-4.py --attempts-per-segment 5
+### Más intentos para mejor timing
+```bash
+python3 clon-voice-srt.py \
+  --attempts-per-segment 5 \
+  --temperature 0.9
 ```
 
-The output folder is:
-
-```text
-output-option-4/
+### Control de silencio personalizado
+```bash
+python3 clon-voice-srt.py \
+  --keep-silence \
+  --silence-threshold-ratio 0.03 \
+  --trim-padding 0.1
 ```
 
-##### Chatterbox-Turbo
-
-```python
-import torchaudio as ta
-import torch
-from chatterbox.tts_turbo import ChatterboxTurboTTS
-
-# Load the Turbo model
-model = ChatterboxTurboTTS.from_pretrained(device="cuda")
-
-# Generate with Paralinguistic Tags
-text = "Hi there, Sarah here from MochaFone calling you back [chuckle], have you got one minute to chat about the billing issue?"
-
-# Generate audio (requires a reference clip for voice cloning)
-wav = model.generate(text, audio_prompt_path="your_10s_ref_clip.wav")
-
-ta.save("test-turbo.wav", wav, model.sr)
+### Configuración para voz dramática/expresiva
+```bash
+python3 clon-voice-srt.py \
+  --model multilingual \
+  --cfg-weight 0.3 \
+  --exaggeration 0.8 \
+  --temperature 0.9
 ```
 
-##### Chatterbox and Chatterbox-Multilingual
+## Formato de archivo SRT
 
-```python
+El archivo SRT debe seguir el formato estándar:
 
-import torchaudio as ta
-from chatterbox.tts import ChatterboxTTS
-from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-
-# English example
-model = ChatterboxTTS.from_pretrained(device="cuda")
-
-text = "Ezreal and Jinx teamed up with Ahri, Yasuo, and Teemo to take down the enemy's Nexus in an epic late-game pentakill."
-wav = model.generate(text)
-ta.save("test-english.wav", wav, model.sr)
-
-# Multilingual examples
-multilingual_model = ChatterboxMultilingualTTS.from_pretrained(device=device)
-# v2 remains the default. To use the v3 multilingual checkpoint:
-# multilingual_model = ChatterboxMultilingualTTS.from_pretrained(device=device, t3_model="v3")
-
-french_text = "Bonjour, comment ça va? Ceci est le modèle de synthèse vocale multilingue Chatterbox, il prend en charge 23 langues."
-wav_french = multilingual_model.generate(french_text, language_id="fr")
-ta.save("test-french.wav", wav_french, model.sr)
-
-chinese_text = "你好，今天天气真不错，希望你有一个愉快的周末。"
-wav_chinese = multilingual_model.generate(chinese_text, language_id="zh")
-ta.save("test-chinese.wav", wav_chinese, model.sr)
-
-# If you want to synthesize with a different voice, specify the audio prompt
-AUDIO_PROMPT_PATH = "YOUR_FILE.wav"
-wav = model.generate(text, audio_prompt_path=AUDIO_PROMPT_PATH)
-ta.save("test-2.wav", wav, model.sr)
 ```
-See `example_tts.py` and `example_vc.py` for more examples.
+1
+00:00:00,040 --> 00:00:06,009
+There's a guy who, in 2014, opened a laptop in a cafe in Thailand.
 
-## Supported Languages
-Arabic (ar) • Danish (da) • German (de) • Greek (el) • English (en) • Spanish (es) • Finnish (fi) • French (fr) • Hebrew (he) • Hindi (hi) • Italian (it) • Japanese (ja) • Korean (ko) • Malay (ms) • Dutch (nl) • Norwegian (no) • Polish (pl) • Portuguese (pt) • Russian (ru) • Swedish (sv) • Swahili (sw) • Turkish (tr) • Chinese (zh)
+2
+00:00:06,280 --> 00:00:08,960
+No team, no investors, no office.
 
-## Original Chatterbox Tips
-- **General Use (TTS and Voice Agents):**
-  - Ensure that the reference clip matches the specified language tag. Otherwise, language transfer outputs may inherit the accent of the reference clip’s language. To mitigate this, set `cfg_weight` to `0`.
-  - The default settings (`exaggeration=0.5`, `cfg_weight=0.5`) work well for most prompts across all languages.
-  - If the reference speaker has a fast speaking style, lowering `cfg_weight` to around `0.3` can improve pacing.
-
-- **Expressive or Dramatic Speech:**
-  - Try lower `cfg_weight` values (e.g. `~0.3`) and increase `exaggeration` to around `0.7` or higher.
-  - Higher `exaggeration` tends to speed up speech; reducing `cfg_weight` helps compensate with slower, more deliberate pacing.
-
-
-## Built-in PerTh Watermarking for Responsible AI
-
-Every audio file generated by Chatterbox includes [Resemble AI's Perth (Perceptual Threshold) Watermarker](https://github.com/resemble-ai/perth) - imperceptible neural watermarks that survive MP3 compression, audio editing, and common manipulations while maintaining nearly 100% detection accuracy.
-
-
-## Watermark extraction
-
-You can look for the watermark using the following script.
-
-```python
-import perth
-import librosa
-
-AUDIO_PATH = "YOUR_FILE.wav"
-
-# Load the watermarked audio
-watermarked_audio, sr = librosa.load(AUDIO_PATH, sr=None)
-
-# Initialize watermarker (same as used for embedding)
-watermarker = perth.PerthImplicitWatermarker()
-
-# Extract watermark
-watermark = watermarker.get_watermark(watermarked_audio, sample_rate=sr)
-print(f"Extracted watermark: {watermark}")
-# Output: 0.0 (no watermark) or 1.0 (watermarked)
+3
+00:00:09,000 --> 00:00:12,150
+And today it brings in almost 3 million dollars a year.
 ```
 
+**Elementos requeridos:**
+- Número de segmento
+- Timestamps en formato `HH:MM:SS,mmm --> HH:MM:SS,mmm`
+- Texto del subtítulo
 
-## Official Discord
+## Estructura de directorios recomendada
 
-👋 Join us on [Discord](https://discord.gg/rJq9cRJBJ6) and let's build something awesome together!
-
-## Evaluation
-Chatterbox Turbo was evaluated using Podonos, a platform for reproducible subjective speech evaluation.
-
-We compared Chatterbox Turbo to competitive TTS systems using Podonos' standardized evaluation suite, focusing on overall preference, naturalness, and expressiveness.
-
-Evaluation reports:
-- [Chatterbox Turbo vs ElevenLabs Turbo v2.5](https://podonos.com/resembleai/chatterbox-turbo-vs-elevenlabs-turbo)
-- [Chatterbox Turbo vs Cartesia Sonic 3](https://podonos.com/resembleai/chatterbox-turbo-vs-cartesia-sonic3)
-- [Chatterbox Turbo vs VibeVoice 7B](https://podonos.com/resembleai/chatterbox-turbo-vs-vibevoice7b)
-
-These evaluations were conducted under identical conditions and are publicly accessible via Podonos.
-
-## Acknowledgements
-- [Podonos](https://podonos.com) — for supporting reproducible subjective speech evaluation
-- [Cosyvoice](https://github.com/FunAudioLLM/CosyVoice)
-- [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning)
-- [HiFT-GAN](https://github.com/yl4579/HiFTNet)
-- [Llama 3](https://github.com/meta-llama/llama3)
-- [S3Tokenizer](https://github.com/xingchensong/S3Tokenizer)
-
-## Citation
-If you find this model useful, please consider citing.
 ```
-@misc{chatterboxtts2025,
-  author       = {{Resemble AI}},
-  title        = {{Chatterbox-TTS}},
-  year         = {2025},
-  howpublished = {\url{https://github.com/resemble-ai/chatterbox}},
-  note         = {GitHub repository}
-}
+proyecto/
+├── clon-voice-srt.py
+├── assets/
+│   ├── subtitles/
+│   │   ├── subtitles_video_en.srt
+│   │   ├── subtitles_video_es.srt
+│   │   └── subtitles_video_fr.srt
+│   └── audio/
+│       └── voice-reference.wav
+└── output-srt/
+    ├── segment_000_000.04-006.01.wav
+    ├── segment_001_006.28-008.96.wav
+    └── segments_manifest.json
 ```
-## Disclaimer
-Don't use this model to do bad things. Prompts are sourced from freely available data on the internet.
+
+## Archivos de salida
+
+El script genera:
+
+1. **Archivos de audio**: Un WAV por segmento con timing optimizado
+   - Formato: `segment_XXX_inicio-fin.wav`
+   - Duración ajustada al timing original del SRT
+
+2. **Manifest detallado**: `segments_manifest.json` con métricas completas:
+   - Duración original vs generada
+   - Perfil de generación usado
+   - Deltas de timing
+   - Configuración aplicada
+
+## Idiomas soportados
+
+**Modelo Multilingual**: Arabic (ar) • Danish (da) • German (de) • Greek (el) • English (en) • Spanish (es) • Finnish (fi) • French (fr) • Hebrew (he) • Hindi (hi) • Italian (it) • Japanese (ja) • Korean (ko) • Malay (ms) • Dutch (nl) • Norwegian (no) • Polish (pl) • Portuguese (pt) • Russian (ru) • Swedish (sv) • Swahili (sw) • Turkish (tr) • Chinese (zh)
+
+**Modelo Turbo**: Solo inglés (optimizado para velocidad)
+
+## Consejos de optimización
+
+### Para mejor timing:
+- Aumentar `--attempts-per-segment` a 5-7
+- Ajustar `--temperature` entre 0.7-1.0
+- Usar `--trim-padding` menor (0.02-0.03)
+
+### Para mejor calidad de voz:
+- Usar voz de referencia de 5-15 segundos
+- Audio limpio, sin ruido de fondo
+- Coincidir idioma de referencia con `--language-id`
+
+### Para control de acento:
+- `--accent-strength` bajo (0.2-0.4): Sigue más el idioma seleccionado
+- `--accent-strength` alto (0.6-0.8): Sigue más la voz de referencia
+
+### Para voz dramática:
+- `--exaggeration` alto (0.7-0.9)
+- `--cfg-weight` bajo (0.2-0.4)
+- `--temperature` alto (0.9-1.1)
+
+## Requisitos del sistema
+
+- Python 3.8+
+- PyTorch con soporte CUDA/MPS (recomendado)
+- 4GB+ VRAM para modelo multilingual
+- 2GB+ VRAM para modelo turbo

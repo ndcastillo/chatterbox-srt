@@ -1,0 +1,91 @@
+1
+00:00:00,020 --> 00:00:06,080
+Four years have passed since the first prompting competition. This is an event where people
+
+2
+00:00:06,099 --> 00:00:12,480
+come together and compete to get the best results from an artificial intelligence model using only
+
+3
+00:00:12,500 --> 00:00:13,480
+prompts.
+
+4
+00:00:13,480 --> 00:00:18,550
+In 2022, two designers in Dresden, Germany, created this first battle, and the audience
+
+5
+00:00:18,579 --> 00:00:24,030
+had to vote on who generated the image with the greatest impact using only a prompt. With this,
+
+6
+00:00:24,059 --> 00:00:29,079
+they created a foundation for the prompting community, which would later create frameworks for
+
+7
+00:00:29,100 --> 00:00:30,359
+structuring prompts.
+
+8
+00:00:30,359 --> 00:00:34,049
+That same year, the "Chain of Thought" article was published, an article
+
+9
+00:00:34,100 --> 00:00:39,159
+that introduced a technique for complex reasoning in LLMs, where intermediate steps were placed
+
+10
+00:00:39,179 --> 00:00:44,140
+before giving the answers. In the following years, more experiments and literature would begin to emerge
+
+11
+00:00:44,179 --> 00:00:49,439
+around reasoning techniques, reliability, and verification.
+
+12
+00:00:49,460 --> 00:00:55,990
+In 2023, the Prompt Royale took place in Singapore, with more than 400 participants, and
+
+13
+00:00:56,020 --> 00:01:00,359
+She-Latau won with a more effective structure called "CO-STAR."
+
+14
+00:01:00,359 --> 00:01:02,259
+One year later, in 2024,
+
+15
+00:01:02,299 --> 00:01:08,480
+the Global Prompt Championship was held in Dubai, with more than 3,800 participants and a prize
+
+16
+00:01:08,500 --> 00:01:10,760
+of 270,000 dollars.
+
+17
+00:01:10,760 --> 00:01:14,799
+This discipline is barely five years old, and the oldest prompting article dates back to
+
+18
+00:01:14,819 --> 00:01:16,700
+2009.
+
+19
+00:01:16,819 --> 00:01:21,519
+Prompt engineering can be understood not as a title, but as a skill,
+
+20
+00:01:21,540 --> 00:01:27,159
+one that can help you communicate better with LLMs. You can read the full post about prompt structures
+
+21
+00:01:27,180 --> 00:01:31,209
+on my personal website, Davidcastillo.be.
+
+22
+00:01:31,209 --> 00:01:32,590
+And if you like more content about tech tools,
+
+23
+00:01:32,620 --> 00:01:36,760
+you can join the Indie Builders community, which you can also find on my websites.

@@ -1,0 +1,441 @@
+{
+  "segments": [
+    {
+      "id": "1",
+      "start": 0.02,
+      "end": 6.08,
+      "duration": 6.0600000000000005,
+      "raw_generated_duration": 5.88,
+      "speech_duration": 5.604791666666666,
+      "saved_duration": 6.06,
+      "duration_delta": -8.881784197001252e-16,
+      "speech_duration_delta": -0.4552083333333341,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Four years have passed since the first prompting competition. This is an event where people",
+      "audio": "output.en/segment_000_000.02-006.08.wav"
+    },
+    {
+      "id": "2",
+      "start": 6.099,
+      "end": 12.48,
+      "duration": 6.381,
+      "raw_generated_duration": 5.84,
+      "speech_duration": 5.655208333333333,
+      "saved_duration": 6.381,
+      "duration_delta": 0.0,
+      "speech_duration_delta": -0.7257916666666668,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "come together and compete to get the best results from an artificial intelligence model using only",
+      "audio": "output.en/segment_001_006.10-012.48.wav"
+    },
+    {
+      "id": "3",
+      "start": 12.5,
+      "end": 13.48,
+      "duration": 0.9800000000000004,
+      "raw_generated_duration": 1.2,
+      "speech_duration": 0.7603333333333333,
+      "saved_duration": 0.98,
+      "duration_delta": -4.440892098500626e-16,
+      "speech_duration_delta": -0.21966666666666712,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "prompts.",
+      "audio": "output.en/segment_002_012.50-013.48.wav"
+    },
+    {
+      "id": "4",
+      "start": 13.48,
+      "end": 18.55,
+      "duration": 5.07,
+      "raw_generated_duration": 6.52,
+      "speech_duration": 6.383333333333334,
+      "saved_duration": 6.383333333333334,
+      "duration_delta": 1.3133333333333335,
+      "speech_duration_delta": 1.3133333333333335,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "In 2022, two designers in Dresden, Germany, created this first battle, and the audience",
+      "audio": "output.en/segment_003_013.48-018.55.wav"
+    },
+    {
+      "id": "5",
+      "start": 18.579,
+      "end": 24.03,
+      "duration": 5.4510000000000005,
+      "raw_generated_duration": 5.64,
+      "speech_duration": 5.386,
+      "saved_duration": 5.451,
+      "duration_delta": -8.881784197001252e-16,
+      "speech_duration_delta": -0.06500000000000039,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "had to vote on who generated the image with the greatest impact using only a prompt. With this,",
+      "audio": "output.en/segment_004_018.58-024.03.wav"
+    },
+    {
+      "id": "6",
+      "start": 24.059,
+      "end": 29.079,
+      "duration": 5.02,
+      "raw_generated_duration": 5.32,
+      "speech_duration": 5.1102083333333335,
+      "saved_duration": 5.1102083333333335,
+      "duration_delta": 0.09020833333333389,
+      "speech_duration_delta": 0.09020833333333389,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "they created a foundation for the prompting community, which would later create frameworks for",
+      "audio": "output.en/segment_005_024.06-029.08.wav"
+    },
+    {
+      "id": "7",
+      "start": 29.1,
+      "end": 30.359,
+      "duration": 1.2590000000000003,
+      "raw_generated_duration": 1.4,
+      "speech_duration": 1.2029583333333334,
+      "saved_duration": 1.259,
+      "duration_delta": -4.440892098500626e-16,
+      "speech_duration_delta": -0.05604166666666699,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "structuring prompts.",
+      "audio": "output.en/segment_006_029.10-030.36.wav"
+    },
+    {
+      "id": "8",
+      "start": 30.359,
+      "end": 34.049,
+      "duration": 3.6899999999999977,
+      "raw_generated_duration": 4.32,
+      "speech_duration": 4.105083333333333,
+      "saved_duration": 4.105083333333333,
+      "duration_delta": 0.41508333333333525,
+      "speech_duration_delta": 0.41508333333333525,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "That same year, the \"Chain of Thought\" article was published, an article",
+      "audio": "output.en/segment_007_030.36-034.05.wav"
+    },
+    {
+      "id": "9",
+      "start": 34.1,
+      "end": 39.159,
+      "duration": 5.0589999999999975,
+      "raw_generated_duration": 5.96,
+      "speech_duration": 5.709041666666667,
+      "saved_duration": 5.709041666666667,
+      "duration_delta": 0.6500416666666693,
+      "speech_duration_delta": 0.6500416666666693,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "that introduced a technique for complex reasoning in LLMs, where intermediate steps were placed",
+      "audio": "output.en/segment_008_034.10-039.16.wav"
+    },
+    {
+      "id": "10",
+      "start": 39.179,
+      "end": 44.14,
+      "duration": 4.9609999999999985,
+      "raw_generated_duration": 5.96,
+      "speech_duration": 5.782208333333333,
+      "saved_duration": 5.782208333333333,
+      "duration_delta": 0.8212083333333347,
+      "speech_duration_delta": 0.8212083333333347,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "before giving the answers. In the following years, more experiments and literature would begin to emerge",
+      "audio": "output.en/segment_009_039.18-044.14.wav"
+    },
+    {
+      "id": "11",
+      "start": 44.179,
+      "end": 49.439,
+      "duration": 5.259999999999998,
+      "raw_generated_duration": 4.04,
+      "speech_duration": 3.7479583333333335,
+      "saved_duration": 5.26,
+      "duration_delta": 1.7763568394002505e-15,
+      "speech_duration_delta": -1.5120416666666645,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "around reasoning techniques, reliability, and verification.",
+      "audio": "output.en/segment_010_044.18-049.44.wav"
+    },
+    {
+      "id": "12",
+      "start": 49.46,
+      "end": 55.99,
+      "duration": 6.530000000000001,
+      "raw_generated_duration": 6.72,
+      "speech_duration": 6.515375,
+      "saved_duration": 6.53,
+      "duration_delta": -8.881784197001252e-16,
+      "speech_duration_delta": -0.014625000000001442,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "In 2023, the Prompt Royale took place in Singapore, with more than 400 participants, and",
+      "audio": "output.en/segment_011_049.46-055.99.wav"
+    },
+    {
+      "id": "13",
+      "start": 56.02,
+      "end": 60.359,
+      "duration": 4.338999999999999,
+      "raw_generated_duration": 4.4,
+      "speech_duration": 4.205666666666667,
+      "saved_duration": 4.339,
+      "duration_delta": 1.7763568394002505e-15,
+      "speech_duration_delta": -0.13333333333333197,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "She-Latau won with a more effective structure called \"CO-STAR.\"",
+      "audio": "output.en/segment_012_056.02-060.36.wav"
+    },
+    {
+      "id": "14",
+      "start": 60.359,
+      "end": 62.259,
+      "duration": 1.8999999999999986,
+      "raw_generated_duration": 2.56,
+      "speech_duration": 2.2260416666666667,
+      "saved_duration": 2.2260416666666667,
+      "duration_delta": 0.3260416666666681,
+      "speech_duration_delta": 0.3260416666666681,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "One year later, in 2024,",
+      "audio": "output.en/segment_013_060.36-062.26.wav"
+    },
+    {
+      "id": "15",
+      "start": 62.299,
+      "end": 68.48,
+      "duration": 6.1810000000000045,
+      "raw_generated_duration": 6.72,
+      "speech_duration": 6.469,
+      "saved_duration": 6.469,
+      "duration_delta": 0.2879999999999958,
+      "speech_duration_delta": 0.2879999999999958,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "the Global Prompt Championship was held in Dubai, with more than 3,800 participants and a prize",
+      "audio": "output.en/segment_014_062.30-068.48.wav"
+    },
+    {
+      "id": "16",
+      "start": 68.5,
+      "end": 70.76,
+      "duration": 2.260000000000005,
+      "raw_generated_duration": 2.56,
+      "speech_duration": 2.301625,
+      "saved_duration": 2.301625,
+      "duration_delta": 0.041624999999994916,
+      "speech_duration_delta": 0.041624999999994916,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "of 270,000 dollars.",
+      "audio": "output.en/segment_015_068.50-070.76.wav"
+    },
+    {
+      "id": "17",
+      "start": 70.76,
+      "end": 74.799,
+      "duration": 4.0390000000000015,
+      "raw_generated_duration": 5.04,
+      "speech_duration": 4.81625,
+      "saved_duration": 4.81625,
+      "duration_delta": 0.7772499999999987,
+      "speech_duration_delta": 0.7772499999999987,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "This discipline is barely five years old, and the oldest prompting article dates back to",
+      "audio": "output.en/segment_016_070.76-074.80.wav"
+    },
+    {
+      "id": "18",
+      "start": 74.819,
+      "end": 76.7,
+      "duration": 1.8810000000000002,
+      "raw_generated_duration": 1.64,
+      "speech_duration": 1.1550833333333332,
+      "saved_duration": 1.881,
+      "duration_delta": -2.220446049250313e-16,
+      "speech_duration_delta": -0.725916666666667,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "2009.",
+      "audio": "output.en/segment_017_074.82-076.70.wav"
+    },
+    {
+      "id": "19",
+      "start": 76.819,
+      "end": 81.519,
+      "duration": 4.700000000000003,
+      "raw_generated_duration": 4.72,
+      "speech_duration": 4.409416666666667,
+      "saved_duration": 4.7,
+      "duration_delta": -2.6645352591003757e-15,
+      "speech_duration_delta": -0.29058333333333586,
+      "generation_profile": {
+        "temperature": 0.7000000000000001,
+        "top_p": 0.8999999999999999,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "Prompt engineering can be understood not as a title, but as a skill,",
+      "audio": "output.en/segment_018_076.82-081.52.wav"
+    },
+    {
+      "id": "20",
+      "start": 81.54,
+      "end": 87.159,
+      "duration": 5.619,
+      "raw_generated_duration": 6.08,
+      "speech_duration": 5.784916666666667,
+      "saved_duration": 5.784916666666667,
+      "duration_delta": 0.16591666666666693,
+      "speech_duration_delta": 0.16591666666666693,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "one that can help you communicate better with LLMs. You can read the full post about prompt structures",
+      "audio": "output.en/segment_019_081.54-087.16.wav"
+    },
+    {
+      "id": "21",
+      "start": 87.18,
+      "end": 91.209,
+      "duration": 4.028999999999996,
+      "raw_generated_duration": 2.96,
+      "speech_duration": 2.738,
+      "saved_duration": 4.029,
+      "duration_delta": 3.552713678800501e-15,
+      "speech_duration_delta": -1.2909999999999964,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "on my personal website, Davidcastillo.be.",
+      "audio": "output.en/segment_020_087.18-091.21.wav"
+    },
+    {
+      "id": "22",
+      "start": 91.209,
+      "end": 92.59,
+      "duration": 1.3810000000000002,
+      "raw_generated_duration": 2.64,
+      "speech_duration": 2.2920416666666665,
+      "saved_duration": 2.2920416666666665,
+      "duration_delta": 0.9110416666666663,
+      "speech_duration_delta": 0.9110416666666663,
+      "generation_profile": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "And if you like more content about tech tools,",
+      "audio": "output.en/segment_021_091.21-092.59.wav"
+    },
+    {
+      "id": "23",
+      "start": 92.62,
+      "end": 96.76,
+      "duration": 4.140000000000001,
+      "raw_generated_duration": 4.88,
+      "speech_duration": 4.7203333333333335,
+      "saved_duration": 4.7203333333333335,
+      "duration_delta": 0.5803333333333329,
+      "speech_duration_delta": 0.5803333333333329,
+      "generation_profile": {
+        "temperature": 0.9,
+        "top_p": 0.98,
+        "top_k": 1000,
+        "repetition_penalty": 1.2
+      },
+      "text": "you can join the Indie Builders community, which you can also find on my websites.",
+      "audio": "output.en/segment_022_092.62-096.76.wav"
+    }
+  ]
+}
